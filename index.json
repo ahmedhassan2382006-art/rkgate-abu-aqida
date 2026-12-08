@@ -2,30 +2,12 @@
  "section": "aqida",
  "books": [
   {
-   "title": "فتاوى ورسائل الشيخ محمد بن إبراهيم آل الشيخ - المكتبة",
-   "author": "محمد بن إبراهيم آل شيخ",
-   "type": "letters",
-   "bytes": 7980559,
-   "path": "letters/فتاوى ورسائل الشيخ محمد بن إبراهيم آل الشيخ - المكتبة.txt",
-   "source_catalog": "https://archive.org/details/1_20201216_20201216_2131",
-   "title_source": "catalog"
-  },
-  {
    "title": "رسائل النور لبديع الزمان سعيد النورسي المجموعة العربية الكاملة",
    "author": "تأليف بديع الزمان سعيد النورسي - ترجمة إحسان قاسم الصالحي",
    "type": "letters",
    "bytes": 2579006,
    "path": "letters/رسائل النور لبديع الزمان سعيد النورسي المجموعة العربية الكاملة.txt",
    "source_catalog": "https://archive.org/details/01_20230831",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مجموعة الرسائل والمسائل النجدية",
-   "author": "الملك عبد العزيز آل سعود",
-   "type": "letters",
-   "bytes": 1667575,
-   "path": "letters/مجموعة الرسائل والمسائل النجدية.txt",
-   "source_catalog": "https://archive.org/details/0157268",
    "title_source": "catalog"
   },
   {
@@ -74,15 +56,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "[رسائل اخوند ملا صدرا",
-   "author": "",
-   "type": "letters",
-   "bytes": 672148,
-   "path": "letters/[رسائل اخوند ملا صدرا.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "مجموع رسائل ومؤلفات المجلد الأول",
    "author": "",
    "type": "letters",
@@ -106,15 +79,6 @@
    "type": "letters",
    "bytes": 459111,
    "path": "letters/الرسائل الشخصية - محمد بن عبد الوهاب.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "فرائد اللالى من رسائل الغزالى",
-   "author": "",
-   "type": "letters",
-   "bytes": 453320,
-   "path": "letters/فرائد اللالى من رسائل الغزالى.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -146,15 +110,6 @@
    "title_source": "filename"
   },
   {
-   "title": "رسالة التوحيد",
-   "author": "",
-   "type": "letters",
-   "bytes": 386383,
-   "path": "letters/رسالة التوحيد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "رسالة التوحيد محمد عمارة Z كتاب",
    "author": "",
    "type": "letters",
@@ -164,39 +119,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "رسالة التوحيد",
-   "author": "",
-   "type": "letters",
-   "bytes": 325578,
-   "path": "letters/رسالة التوحيد (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "رسائل متعلقة بأصول الدين للشيخ محمد صالح الغرسي حفظه الله",
    "author": "",
    "type": "letters",
    "bytes": 302405,
    "path": "letters/رسائل متعلقة بأصول الدين للشيخ محمد صالح الغرسي حفظه الله.txt",
    "source_catalog": "https://archive.org/details/1.doc_202407",
-   "title_source": "catalog"
-  },
-  {
-   "title": "أطباء من أجل المملكة (عمل مستشفيات الإرساليات الأمريكية في المملكة بول ارميردنغ 0",
-   "author": "",
-   "type": "letters",
-   "bytes": 287742,
-   "path": "letters/أطباء من أجل المملكة (عمل مستشفيات الإرساليات الأمريكية في المملكة بول ارميردنغ 0.txt",
-   "source_catalog": "https://archive.org/details/0_20240218_20240218_0526",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الرسالة الكلامية للعلامة السيد حسن الچوري",
-   "author": "",
-   "type": "letters",
-   "bytes": 273926,
-   "path": "letters/الرسالة الكلامية للعلامة السيد حسن الچوري.txt",
-   "source_catalog": "https://archive.org/details/1_20200808_20200808_1546",
    "title_source": "catalog"
   },
   {
@@ -223,24 +151,6 @@
    "type": "letters",
    "bytes": 235747,
    "path": "letters/الرسالة التدمرية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "رسالة النفحات الالهية فى كيفية سلوك الطريقة المحمدية",
-   "author": "",
-   "type": "letters",
-   "bytes": 233972,
-   "path": "letters/رسالة النفحات الالهية فى كيفية سلوك الطريقة المحمدية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "رسالة النفحات الالهية فى كيفية سلوك الطريقة المحمدية",
-   "author": "",
-   "type": "letters",
-   "bytes": 233204,
-   "path": "letters/رسالة النفحات الالهية فى كيفية سلوك الطريقة المحمدية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -290,15 +200,6 @@
    "title_source": "filename"
   },
   {
-   "title": "مقالات النديم ادبية، وطنية، عمرانية، تاريخية، فلسفية",
-   "author": "",
-   "type": "letters",
-   "bytes": 183487,
-   "path": "letters/مقالات النديم ادبية، وطنية، عمرانية، تاريخية، فلسفية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "رسالة التوحيد للدهلوي",
    "author": "",
    "type": "letters",
@@ -317,56 +218,11 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب الدرر السنيه فى الرد على الوهابية ؛ ويليه رسالة ا العصر",
-   "author": "",
-   "type": "letters",
-   "bytes": 166552,
-   "path": "letters/كتاب الدرر السنيه فى الرد على الوهابية ؛ ويليه رسالة ا العصر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الدرر السنيه فى الرد على الوهابية ؛ ويليه رسالة النصر",
-   "author": "",
-   "type": "letters",
-   "bytes": 163962,
-   "path": "letters/كتاب الدرر السنيه فى الرد على الوهابية ؛ ويليه رسالة النصر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الدرر السنيه فى الرد على الوهابية ؛ ويليه رسالة النص",
-   "author": "",
-   "type": "letters",
-   "bytes": 163013,
-   "path": "letters/كتاب الدرر السنيه فى الرد على الوهابية ؛ ويليه رسالة النص (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "رسالة التوحيد - عبدالرحمن يوسف عبدالصمد",
    "author": "",
    "type": "letters",
    "bytes": 161748,
    "path": "letters/رسالة التوحيد - عبدالرحمن يوسف عبدالصمد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "مجموع الرسائل الالهية",
-   "author": "",
-   "type": "letters",
-   "bytes": 155431,
-   "path": "letters/مجموع الرسائل الالهية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "مجموع الرسائل الالهية",
-   "author": "",
-   "type": "letters",
-   "bytes": 154834,
-   "path": "letters/مجموع الرسائل الالهية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -378,15 +234,6 @@
    "path": "letters/رسالة في مجعولية الماهيات وتلیها رسالة في مذهب الطبائعيين للعلامة أبي السعادات حسن بن محمد العطار الشافعي.txt",
    "source_catalog": "https://archive.org/details/1-4929576029976002709",
    "title_source": "catalog"
-  },
-  {
-   "title": "رسالة فى ابطال مذهب الدهر بين وبيان مفاسدهم واثب العمر",
-   "author": "",
-   "type": "letters",
-   "bytes": 131124,
-   "path": "letters/رسالة فى ابطال مذهب الدهر بين وبيان مفاسدهم واثب العمر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الرسالة السنية إلى الطائفة العدوية",
@@ -479,15 +326,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الميزان العادل بين الحق والباطل رسالة مكتبية فى الف تابيين",
-   "author": "",
-   "type": "letters",
-   "bytes": 59247,
-   "path": "letters/الميزان العادل بين الحق والباطل رسالة مكتبية فى الف تابيين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "هذه الرسالة تسمى كشف الزور والبهتان من صنعة بنى ساسان",
    "author": "",
    "type": "letters",
@@ -533,15 +371,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "رسالة سليم الأول إلى قانصوه الغوري بناءً على طلبه بتزويده بكمية من الخشب وبعدد من معلمي صن",
-   "author": "",
-   "type": "letters",
-   "bytes": 9340,
-   "path": "letters/رسالة سليم الأول إلى قانصوه الغوري بناءً على طلبه بتزويده بكمية من الخشب وبعدد من معلمي صن.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Ḥikmah al mutaʻāliyah fī al masāʼil al rubūbīyah, al musammá bi al Asfār al arbaʻah",
    "author": "",
    "type": "poetry",
@@ -551,29 +380,11 @@
    "title_source": "filename"
   },
   {
-   "title": "الجزء الاول السادس من كتاب اتحاف السادة المتقي الدين",
-   "author": "",
-   "type": "poetry",
-   "bytes": 3004787,
-   "path": "poetry/الجزء الاول السادس من كتاب اتحاف السادة المتقي الدين (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.12",
    "author": "",
    "type": "poetry",
    "bytes": 2713448,
    "path": "poetry/al Manār. v.12.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.10",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2677704,
-   "path": "poetry/al Manār. v.10.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -596,29 +407,11 @@
    "title_source": "filename"
   },
   {
-   "title": "al Manār. v.7",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2495981,
-   "path": "poetry/al Manār. v.7.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.9",
    "author": "",
    "type": "poetry",
    "bytes": 2464006,
    "path": "poetry/al Manār. v.9.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر ؛ كتاب الكب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2399104,
-   "path": "poetry/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر ؛ كتاب الكب.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -650,29 +443,11 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر محلى ال يان",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2335154,
-   "path": "poetry/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر محلى ال يان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.17",
    "author": "",
    "type": "poetry",
    "bytes": 2321084,
    "path": "poetry/al Manār. v.17.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2174333,
-   "path": "poetry/al Manār. v.1.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -686,15 +461,6 @@
    "title_source": "filename"
   },
   {
-   "title": "al-Manār. v.6",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2136990,
-   "path": "poetry/al-Manār. v.6.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.29",
    "author": "",
    "type": "poetry",
@@ -704,29 +470,11 @@
    "title_source": "filename"
   },
   {
-   "title": "al Manār. v.5",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2100197,
-   "path": "poetry/al Manār. v.5.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al-Manār. v.29",
    "author": "",
    "type": "poetry",
    "bytes": 2084369,
    "path": "poetry/al-Manār. v.29.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al-Manār. v.5",
-   "author": "",
-   "type": "poetry",
-   "bytes": 2059844,
-   "path": "poetry/al-Manār. v.5.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -749,38 +497,11 @@
    "title_source": "filename"
   },
   {
-   "title": "al Manār. v.26",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1903041,
-   "path": "poetry/al Manār. v.26.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.27",
    "author": "",
    "type": "poetry",
    "bytes": 1899488,
    "path": "poetry/al Manār. v.27.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول الثانى من كتاب عقد اليواقيت الجوهري لسادات",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1855958,
-   "path": "poetry/الجزء الاول الثانى من كتاب عقد اليواقيت الجوهري لسادات.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.4",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1719388,
-   "path": "poetry/al Manār. v.4.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -799,15 +520,6 @@
    "type": "poetry",
    "bytes": 1679714,
    "path": "poetry/al-Manār. v.18.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر ؛ محلى ا ى بيان",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1676719,
-   "path": "poetry/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر ؛ محلى ا ى بيان.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -839,69 +551,6 @@
    "title_source": "filename"
   },
   {
-   "title": "هذا سفر بديع جليل ومجموع غريب قليل المثيل احتوى ع ادرة ع",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1536552,
-   "path": "poetry/هذا سفر بديع جليل ومجموع غريب قليل المثيل احتوى ع ادرة ع.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.30",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1521897,
-   "path": "poetry/al Manār. v.30.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.3",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1482818,
-   "path": "poetry/al Manār. v.3.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al-Manār. v.30",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1481273,
-   "path": "poetry/al-Manār. v.30.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا سفر بديع جليل ومجموع غريب قليل المثيل احتوى ع ادرة ع",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1476432,
-   "path": "poetry/هذا سفر بديع جليل ومجموع غريب قليل المثيل احتوى ع ادرة ع (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Istibṣār fīmā ukhtulifa min al akhbār",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1469249,
-   "path": "poetry/al Istibṣār fīmā ukhtulifa min al akhbār.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب شرح مطالع الانظار على متن طوالع الانوار",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1466135,
-   "path": "poetry/كتاب شرح مطالع الانظار على متن طوالع الانوار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.2",
    "author": "",
    "type": "poetry",
@@ -929,47 +578,11 @@
    "title_source": "filename"
   },
   {
-   "title": "خزينة الاسرار جليلة الاذكار",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1277298,
-   "path": "poetry/خزينة الاسرار جليلة الاذكار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا شرح تجريد العقائد للامام الطوسى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1247583,
-   "path": "poetry/هذا شرح تجريد العقائد للامام الطوسى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "خزينة الاسرار جليلة الاذكار",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1213740,
-   "path": "poetry/خزينة الاسرار جليلة الاذكار (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شرح تجريد الكلام",
    "author": "",
    "type": "poetry",
    "bytes": 1212623,
    "path": "poetry/شرح تجريد الكلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا كتاب انوار السعادة فى ترجمة اسرار الشهادة",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1167692,
-   "path": "poetry/هذا كتاب انوار السعادة فى ترجمة اسرار الشهادة.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1001,87 +614,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا شرح تجريد العقائد للامام الطوسى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1086460,
-   "path": "poetry/هذا شرح تجريد العقائد للامام الطوسى (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب محصل افكار المتقدمين والمتأخرين من العلماء وال تكلمين",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1061098,
-   "path": "poetry/كتاب محصل افكار المتقدمين والمتأخرين من العلماء وال تكلمين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "[Sharh Tajrīd al 'aqa'id]",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1055699,
-   "path": "poetry/[Sharh Tajrīd al 'aqa'id].txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Iḥyāʼ ʻulūm al dīn",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1054707,
-   "path": "poetry/Iḥyāʼ ʻulūm al dīn.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من الانسان الكامل فى معرفة الاواخر والاوائل",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1050738,
-   "path": "poetry/الجزء الاول من الانسان الكامل فى معرفة الاواخر والاوائل.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الصواعق المحرقة فى الرد على اهل البدع والزندقة ؛ و اللسان",
-   "author": "",
-   "type": "poetry",
-   "bytes": 1049776,
-   "path": "poetry/كتاب الصواعق المحرقة فى الرد على اهل البدع والزندقة ؛ و اللسان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al-Jawāʼiz wa-al-ṣilāt min jamʻ al-asāmī wa-al-ṣifāt",
-   "author": "Khān, Ḥasan ibn Ṣiddīq Ḥasan, 1862-",
-   "type": "poetry",
-   "bytes": 981680,
-   "path": "poetry/al-Jawāʼiz wa-al-ṣilāt min jamʻ al-asāmī wa-al-ṣifāt.txt",
-   "source_catalog": "https://archive.org/details/McGillLibrary-rbsc_isl_aljawaiz_BP1662N871880-17295",
-   "title_source": "catalog"
-  },
-  {
-   "title": "al Jawāʼiz wa al ṣilāt min jamʻ al asāmī wa al ṣifāt",
-   "author": "",
-   "type": "poetry",
-   "bytes": 962947,
-   "path": "poetry/al Jawāʼiz wa al ṣilāt min jamʻ al asāmī wa al ṣifāt.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Iḥyāʼ ʻulūm al dīn",
-   "author": "",
-   "type": "poetry",
-   "bytes": 955462,
-   "path": "poetry/Iḥyāʼ ʻulūm al dīn (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "من الفصل السابع إلى نهاية الفصل السادس عشر كتاب صيغة مصورة 000096",
    "author": "",
    "type": "poetry",
@@ -1089,15 +621,6 @@
    "path": "poetry/من الفصل السابع إلى نهاية الفصل السادس عشر كتاب صيغة مصورة 000096.txt",
    "source_catalog": "https://archive.org/details/000096_201810",
    "title_source": "catalog"
-  },
-  {
-   "title": "حاشية على شرح الجوهرة فى علم الكلام",
-   "author": "",
-   "type": "poetry",
-   "bytes": 787349,
-   "path": "poetry/حاشية على شرح الجوهرة فى علم الكلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "al Iḥtijāj ʻalá ahl al lajāj",
@@ -1118,47 +641,11 @@
    "title_source": "filename"
   },
   {
-   "title": "Hādhā Sharḥ al-Madad al-fayyāḍ bi-nūr al-Shifā lil-Qāḍī ʻIyāḍ",
-   "author": "ʻIyāḍ ibn Mūsá, 1083-1149",
-   "type": "poetry",
-   "bytes": 713240,
-   "path": "poetry/Hādhā Sharḥ al-Madad al-fayyāḍ bi-nūr al-Shifā lil-Qāḍī ʻIyāḍ.txt",
-   "source_catalog": "https://archive.org/details/McGillLibrary-rbsc_isl_hadha-sharh_BP752I93Q371859-18834",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الحاشية الكبرى، المسماة، فيض الرحمن على المطال لمطالب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 704764,
-   "path": "poetry/الحاشية الكبرى، المسماة، فيض الرحمن على المطال لمطالب.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Hādhā Sharḥ al Madad al fayyāḍ bi nūr al Shifā lil Qāḍī ʻIyāḍ",
-   "author": "",
-   "type": "poetry",
-   "bytes": 696953,
-   "path": "poetry/Hādhā Sharḥ al Madad al fayyāḍ bi nūr al Shifā lil Qāḍī ʻIyāḍ.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "Maqāmāt ʼAbī ʼal Faḍl Badīʻ ʼal Zamān ʼal Hamadhānī",
    "author": "",
    "type": "poetry",
    "bytes": 689455,
    "path": "poetry/Maqāmāt ʼAbī ʼal Faḍl Badīʻ ʼal Zamān ʼal Hamadhānī.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا كتاب امالى شيخ الطايفة ورئيس الفرقة الناجية ا الطوسى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 684167,
-   "path": "poetry/هذا كتاب امالى شيخ الطايفة ورئيس الفرقة الناجية ا الطوسى.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1190,29 +677,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا كتاب امالى شيخ الطايفة ورئيس الفرقة الناجية الامام الطوسى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 653563,
-   "path": "poetry/هذا كتاب امالى شيخ الطايفة ورئيس الفرقة الناجية الامام الطوسى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب الطبقات في خصوص الأولياء والصالحين والعلماء و لسودان",
    "author": "",
    "type": "poetry",
    "bytes": 642255,
    "path": "poetry/كتاب الطبقات في خصوص الأولياء والصالحين والعلماء و لسودان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا كتاب تنبيه الخواطر ونزهة النواظر المعروف بمجموعة ورام",
-   "author": "",
-   "type": "poetry",
-   "bytes": 641517,
-   "path": "poetry/هذا كتاب تنبيه الخواطر ونزهة النواظر المعروف بمجموعة ورام.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1235,38 +704,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا كتاب شرح فصوص الحكم",
-   "author": "",
-   "type": "poetry",
-   "bytes": 609525,
-   "path": "poetry/هذا كتاب شرح فصوص الحكم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب نور الانوار فى شرح الصحيفة السجادية",
    "author": "",
    "type": "poetry",
    "bytes": 599239,
    "path": "poetry/كتاب نور الانوار فى شرح الصحيفة السجادية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب مصباح الانام وجلاء الظلام فى رد شبه البدعى النج العوام",
-   "author": "",
-   "type": "poetry",
-   "bytes": 606210,
-   "path": "poetry/كتاب مصباح الانام وجلاء الظلام فى رد شبه البدعى النج العوام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "شرح مراقى العبودية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 598940,
-   "path": "poetry/شرح مراقى العبودية.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1316,56 +758,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "Hāshiyah 'alaʹ Ḥāshiyat al Khayālī",
-   "author": "",
-   "type": "poetry",
-   "bytes": 544319,
-   "path": "poetry/Hāshiyah 'alaʹ Ḥāshiyat al Khayālī.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "جواهر البخارى وشرح القسطلانى 700 حديث مشروحة",
    "author": "",
    "type": "poetry",
    "bytes": 543769,
    "path": "poetry/جواهر البخارى وشرح القسطلانى 700 حديث مشروحة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Sharḥ al taʻarruf li maz̲hab al taṣavvuf",
-   "author": "",
-   "type": "poetry",
-   "bytes": 536763,
-   "path": "poetry/Sharḥ al taʻarruf li maz̲hab al taṣavvuf.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب مصباح الانام وجلاء الظلام فى رد شبه البدعى النج العوام",
-   "author": "",
-   "type": "poetry",
-   "bytes": 534077,
-   "path": "poetry/كتاب مصباح الانام وجلاء الظلام فى رد شبه البدعى النج العوام (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "مصباح المتهجد وسلاح المتعبد",
-   "author": "",
-   "type": "poetry",
-   "bytes": 525994,
-   "path": "poetry/مصباح المتهجد وسلاح المتعبد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الشواهد الربوبية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 498286,
-   "path": "poetry/الشواهد الربوبية.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1376,15 +773,6 @@
    "bytes": 495701,
    "path": "poetry/كتاب أولو العزم من الرسل (2).txt",
    "source_catalog": "https://archive.org/details/0543Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "جلد سوم من كتاب مستطاب، مسمى به، اوراد المؤمن لمتقين",
-   "author": "\"خان، سيد مظفر حسين.\"",
-   "type": "poetry",
-   "bytes": 485367,
-   "path": "poetry/جلد سوم من كتاب مستطاب، مسمى به، اوراد المؤمن لمتقين.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-169754",
    "title_source": "catalog"
   },
   {
@@ -1415,15 +803,6 @@
    "title_source": "filename"
   },
   {
-   "title": "جلد سوم من كتاب مستطاب، مسمى به، اوراد المؤمن لمتقين",
-   "author": "",
-   "type": "poetry",
-   "bytes": 472890,
-   "path": "poetry/جلد سوم من كتاب مستطاب، مسمى به، اوراد المؤمن لمتقين (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شمس الهداية ردا على من ضل بقوله ان علمه تعالى لا ي عدومات",
    "author": "",
    "type": "poetry",
@@ -1431,33 +810,6 @@
    "path": "poetry/شمس الهداية ردا على من ضل بقوله ان علمه تعالى لا ي عدومات (2).txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Daul Rani-e-khidr Khan Ed",
-   "author": "Amir Khusraw",
-   "type": "poetry",
-   "bytes": 457741,
-   "path": "poetry/Daul Rani-e-khidr Khan Ed.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286730",
-   "title_source": "catalog"
-  },
-  {
-   "title": "al Ṣawāʻiq al ilāhīyah fī al radd ʻalá al Wahhābīyah",
-   "author": "",
-   "type": "poetry",
-   "bytes": 453838,
-   "path": "poetry/al Ṣawāʻiq al ilāhīyah fī al radd ʻalá al Wahhābīyah.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "QABAS DAILY KUWAIT 1982",
-   "author": "",
-   "type": "poetry",
-   "bytes": 449427,
-   "path": "poetry/QABAS DAILY KUWAIT 1982.txt",
-   "source_catalog": "https://archive.org/details/1982-04-18",
-   "title_source": "catalog"
   },
   {
    "title": "Kitāb fī al adwiya al mufrada",
@@ -1474,15 +826,6 @@
    "type": "poetry",
    "bytes": 443387,
    "path": "poetry/ذخیرۂ کرامت – حصہ اول و دوم مجموعۂ رسائل مولانا کرامت علی جونپوری - ZakhiraeKara.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "u200fهذا شرح الاسماء المعروفة بالجوشن الكبير",
-   "author": "",
-   "type": "poetry",
-   "bytes": 436579,
-   "path": "poetry/u200fهذا شرح الاسماء المعروفة بالجوشن الكبير.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1505,47 +848,11 @@
    "title_source": "filename"
   },
   {
-   "title": "Jami ʼul Ulam",
-   "author": "Razi,i F",
-   "type": "poetry",
-   "bytes": 410331,
-   "path": "poetry/Jami ʼul Ulam.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286587",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الأسئلة والأجوبة الأصولية على العقيدة الواسطية لعبدالعزيز السلمان ط 15 كتاب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 407706,
-   "path": "poetry/الأسئلة والأجوبة الأصولية على العقيدة الواسطية لعبدالعزيز السلمان ط 15 كتاب.txt",
-   "source_catalog": "https://archive.org/details/053815Pdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "Hādhā al majmūʼ al musammā bi Adalla al khayrāt",
    "author": "",
    "type": "poetry",
    "bytes": 376716,
    "path": "poetry/Hādhā al majmūʼ al musammā bi Adalla al khayrāt.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الحاشية عبد الحكيم على الخيالى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 385962,
-   "path": "poetry/الحاشية عبد الحكيم على الخيالى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الانتهاء فى الاستوا",
-   "author": "",
-   "type": "poetry",
-   "bytes": 359242,
-   "path": "poetry/الانتهاء فى الاستوا.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1557,15 +864,6 @@
    "path": "poetry/آثار الشيخ محمد بن عبد الوهاب كتاب.txt",
    "source_catalog": "https://archive.org/details/0043Pdf_201804",
    "title_source": "catalog"
-  },
-  {
-   "title": "حاشية البيجورى على متن السنوسية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 339473,
-   "path": "poetry/حاشية البيجورى على متن السنوسية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "Ḥawāshī kāshifah ʻan ghawāshī ʻalá Sharḥ al Hidāyah",
@@ -1583,15 +881,6 @@
    "bytes": 303528,
    "path": "poetry/الصراع على العقيدة الاشعرية في مواجهة السلفية نهاية القرن 19 وبداية القرن 20.txt",
    "source_catalog": "https://archive.org/details/19-20_202309",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب التوحيد 1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 293187,
-   "path": "poetry/كتاب التوحيد 1.txt",
-   "source_catalog": "https://archive.org/details/1_20230308_20230308_0841",
    "title_source": "catalog"
   },
   {
@@ -1622,24 +911,6 @@
    "title_source": "filename"
   },
   {
-   "title": "شرح الدروس المهمة لعامة الأمة للشيخ هيثم سرحان ( 1)",
-   "author": "Shaykh Haytham Sarhan",
-   "type": "poetry",
-   "bytes": 270199,
-   "path": "poetry/شرح الدروس المهمة لعامة الأمة للشيخ هيثم سرحان ( 1).txt",
-   "source_catalog": "https://archive.org/details/1_20250818_20250818_1705",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الصحيفة الكاملة فى الادعية الجليلة",
-   "author": "",
-   "type": "poetry",
-   "bytes": 265172,
-   "path": "poetry/الصحيفة الكاملة فى الادعية الجليلة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "Mas'alah fī ḥaqq al rujū' fī al ṭalāq",
    "author": "",
    "type": "poetry",
@@ -1654,15 +925,6 @@
    "type": "poetry",
    "bytes": 247618,
    "path": "poetry/Hādhā kitāb Ṭarīqah Muḥammadīyah wa siyar aḥmadīyah. هذا كتاب طريقة محمدية وسير احمدية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب السير والسلوك الى ملك الملوك",
-   "author": "",
-   "type": "poetry",
-   "bytes": 254512,
-   "path": "poetry/كتاب السير والسلوك الى ملك الملوك.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1694,29 +956,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "Damima-i-urdu Kulliyat -e-nazm",
-   "author": "Hali A H",
-   "type": "poetry",
-   "bytes": 234882,
-   "path": "poetry/Damima-i-urdu Kulliyat -e-nazm.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286760",
-   "title_source": "catalog"
-  },
-  {
    "title": "ابن الإسلام منهج متكامل في الشريعة للمبتدئين ج 2 العقيدة والفقه",
    "author": "",
    "type": "poetry",
    "bytes": 232552,
    "path": "poetry/ابن الإسلام منهج متكامل في الشريعة للمبتدئين ج 2 العقيدة والفقه.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Hashiyah al Khaliliyah 'ala 'Uddat al usul",
-   "author": "",
-   "type": "poetry",
-   "bytes": 232301,
-   "path": "poetry/al Hashiyah al Khaliliyah 'ala 'Uddat al usul.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1735,15 +979,6 @@
    "type": "poetry",
    "bytes": 226464,
    "path": "poetry/كتاب الشذرات فى علم النفس والتربية الاخلاقية والعلمية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الشذرات فى علم النفس والتربية الاخلاقية والعلمية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 225153,
-   "path": "poetry/كتاب الشذرات فى علم النفس والتربية الاخلاقية والعلمية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -1773,24 +1008,6 @@
    "path": "poetry/Riyazul Ismaa Fi Ahkamiz Zikri Wa Al Sima.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432324",
    "title_source": "catalog"
-  },
-  {
-   "title": "Ifadatu Sh Shuyukh",
-   "author": "Siddiq Hasan Khan M",
-   "type": "poetry",
-   "bytes": 216787,
-   "path": "poetry/Ifadatu Sh Shuyukh.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286454",
-   "title_source": "catalog"
-  },
-  {
-   "title": "شرح دعاى كميل محتوى بر مطالب عاليه ولطايف عرفانيه",
-   "author": "",
-   "type": "poetry",
-   "bytes": 216673,
-   "path": "poetry/شرح دعاى كميل محتوى بر مطالب عاليه ولطايف عرفانيه.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الرد على النصارى التنصير التنصير القسري لمسلمي الأندلس",
@@ -1856,15 +1073,6 @@
    "title_source": "filename"
   },
   {
-   "title": "صحيفة كاملة",
-   "author": "",
-   "type": "poetry",
-   "bytes": 203067,
-   "path": "poetry/صحيفة كاملة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "سيرة سيد ولد آدم محمد صلى الله عليه وسلم نظم السيد عبدالحميد الخطيب 1555",
    "author": "",
    "type": "poetry",
@@ -1872,15 +1080,6 @@
    "path": "poetry/سيرة سيد ولد آدم محمد صلى الله عليه وسلم نظم السيد عبدالحميد الخطيب 1555.txt",
    "source_catalog": "https://archive.org/details/0805pdf1555",
    "title_source": "catalog"
-  },
-  {
-   "title": "al Nudab al thalāth",
-   "author": "",
-   "type": "poetry",
-   "bytes": 198567,
-   "path": "poetry/al Nudab al thalāth.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "ناصر الطلاب",
@@ -1910,24 +1109,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "al Ṣaḥīfah al ʻAlawīyah wa al tuḥfah al Murtaḍawīyah",
-   "author": "",
-   "type": "poetry",
-   "bytes": 189896,
-   "path": "poetry/al Ṣaḥīfah al ʻAlawīyah wa al tuḥfah al Murtaḍawīyah.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "فتح المجيد بشرح كفاية المريد (شرح عبد السلام اللقاني على المنظومة الجزائرية)",
-   "author": "",
-   "type": "poetry",
-   "bytes": 184831,
-   "path": "poetry/فتح المجيد بشرح كفاية المريد (شرح عبد السلام اللقاني على المنظومة الجزائرية).txt",
-   "source_catalog": "https://archive.org/details/1509202315471115092023154711",
-   "title_source": "catalog"
-  },
-  {
    "title": "الإيمان بالملائكة عليهم الصلاة والسلام كتاب",
    "author": "",
    "type": "poetry",
@@ -1946,15 +1127,6 @@
    "title_source": "filename"
   },
   {
-   "title": "Ayat-e- Baiyanat V-2",
-   "author": "Mohsinu L Mulk , M,a,k",
-   "type": "poetry",
-   "bytes": 179545,
-   "path": "poetry/Ayat-e- Baiyanat V-2.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286788",
-   "title_source": "catalog"
-  },
-  {
    "title": "المسيح في الإسلام",
    "author": "",
    "type": "poetry",
@@ -1962,15 +1134,6 @@
    "path": "poetry/المسيح في الإسلام.txt",
    "source_catalog": "https://archive.org/details/11_20200228_20200228",
    "title_source": "catalog"
-  },
-  {
-   "title": "ناصر الطلاب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 177971,
-   "path": "poetry/ناصر الطلاب (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "النافع يوم الحشر فى شرح باب الحادى عشر",
@@ -1982,42 +1145,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الرد على النصارى المسيح في الإسلام أحمد ديدات",
-   "author": "",
-   "type": "poetry",
-   "bytes": 176386,
-   "path": "poetry/الرد على النصارى المسيح في الإسلام أحمد ديدات.txt",
-   "source_catalog": "https://archive.org/details/1114Pdf_201812",
-   "title_source": "catalog"
-  },
-  {
-   "title": "العروة الوثقى فى الدنيا والعقبى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 173003,
-   "path": "poetry/العروة الوثقى فى الدنيا والعقبى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب اصطلاحات الصوفية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 172914,
-   "path": "poetry/كتاب اصطلاحات الصوفية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الإرشاد إلى توحيد رب العباد دار العاصمة كتاب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 172615,
-   "path": "poetry/الإرشاد إلى توحيد رب العباد دار العاصمة كتاب.txt",
-   "source_catalog": "https://archive.org/details/0303Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "الرد على من يقول (الم) حرف لينفي الألف واللام والميم عن كلام الله",
    "author": "",
    "type": "poetry",
@@ -2025,15 +1152,6 @@
    "path": "poetry/الرد على من يقول (الم) حرف لينفي الألف واللام والميم عن كلام الله.txt",
    "source_catalog": "https://archive.org/details/1187Pdf_201812",
    "title_source": "catalog"
-  },
-  {
-   "title": "Kadımīr haşiyesi yi Lārī",
-   "author": "",
-   "type": "poetry",
-   "bytes": 160180,
-   "path": "poetry/Kadımīr haşiyesi yi Lārī.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "[Collection of Sufi writings and prayers]",
@@ -2050,15 +1168,6 @@
    "type": "poetry",
    "bytes": 158742,
    "path": "poetry/الدر المكنون فى جدث الملك توت عنخ امون ادب وتاريخ.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "[al ʻĀqibah fī dhikr al mawt]",
-   "author": "",
-   "type": "poetry",
-   "bytes": 157476,
-   "path": "poetry/[al ʻĀqibah fī dhikr al mawt].txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -2088,15 +1197,6 @@
    "path": "poetry/[Devotional ] - ldpd14230585.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "شاشة 1 إبليس د.مصطفى محمود",
-   "author": "",
-   "type": "poetry",
-   "bytes": 149389,
-   "path": "poetry/شاشة 1 إبليس د.مصطفى محمود.txt",
-   "source_catalog": "https://archive.org/details/1-._20231110_20231110",
-   "title_source": "catalog"
   },
   {
    "title": "هذا ديننا أحمد الجوهري 1",
@@ -2135,15 +1235,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Hadaiqu L Ushshaq",
-   "author": "Radi M",
-   "type": "poetry",
-   "bytes": 137640,
-   "path": "poetry/Hadaiqu L Ushshaq.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286679",
-   "title_source": "catalog"
-  },
-  {
    "title": "Y8KHJ7O8HLKJ",
    "author": "",
    "type": "poetry",
@@ -2151,15 +1242,6 @@
    "path": "poetry/Y8KHJ7O8HLKJ.txt",
    "source_catalog": "https://archive.org/details/0_20240201_20240201_1659",
    "title_source": "catalog"
-  },
-  {
-   "title": "العدد",
-   "author": "",
-   "type": "poetry",
-   "bytes": 136938,
-   "path": "poetry/العدد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "Dalāʼil al khayrāt etc دلائل الخيرات [إلخ]",
@@ -2178,33 +1260,6 @@
    "path": "poetry/دراسة.txt",
    "source_catalog": "https://archive.org/details/10097",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الطهارة فى تهذيب الاخلاق لابى على مسكوية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 126747,
-   "path": "poetry/كتاب الطهارة فى تهذيب الاخلاق لابى على مسكوية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "[Ḥāshiyah 'alaʹ Ḥāshiyat al Jurjānī]",
-   "author": "",
-   "type": "poetry",
-   "bytes": 125008,
-   "path": "poetry/[Ḥāshiyah 'alaʹ Ḥāshiyat al Jurjānī].txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "اشباع الكلام فى اثبات المولد والقيام",
-   "author": "",
-   "type": "poetry",
-   "bytes": 122829,
-   "path": "poetry/اشباع الكلام فى اثبات المولد والقيام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "فضائل الامام من رسائل حجة الاسلام يعنى مكاتبات حض لغزالى",
@@ -2234,24 +1289,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب سلوان المطاع فى عدوان الاتباع",
-   "author": "",
-   "type": "poetry",
-   "bytes": 110940,
-   "path": "poetry/كتاب سلوان المطاع فى عدوان الاتباع.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "[رسالة فى المناظرات]",
-   "author": "مطبعة نهار",
-   "type": "poetry",
-   "bytes": 110766,
-   "path": "poetry/[رسالة فى المناظرات].txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-028711",
-   "title_source": "catalog"
-  },
-  {
    "title": "حديثا في الخوف والرجاء",
    "author": "",
    "type": "poetry",
@@ -2259,24 +1296,6 @@
    "path": "poetry/حديثا في الخوف والرجاء.txt",
    "source_catalog": "https://archive.org/details/140_20231125",
    "title_source": "catalog"
-  },
-  {
-   "title": "Munyat al murīd fī adab al mufīd wa al mustafīd",
-   "author": "",
-   "type": "poetry",
-   "bytes": 103257,
-   "path": "poetry/Munyat al murīd fī adab al mufīd wa al mustafīd.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Durrah al fākhirah",
-   "author": "",
-   "type": "poetry",
-   "bytes": 101251,
-   "path": "poetry/al Durrah al fākhirah.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الغربة لابن القيم",
@@ -2288,15 +1307,6 @@
    "title_source": "filename"
   },
   {
-   "title": "شرح الحجب والاستار فى مقامات اهل الانوار والاسرار",
-   "author": "",
-   "type": "poetry",
-   "bytes": 100134,
-   "path": "poetry/شرح الحجب والاستار فى مقامات اهل الانوار والاسرار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalāh ʻalá al nabī al mukhtār - ldpd13892935",
    "author": "",
    "type": "poetry",
@@ -2304,15 +1314,6 @@
    "path": "poetry/Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalāh ʻalá al nabī al mukhtār - ldpd13892935.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Hadya Ashmania",
-   "author": "Muhammad Ali Sayed",
-   "type": "poetry",
-   "bytes": 99386,
-   "path": "poetry/Hadya Ashmania.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286869",
-   "title_source": "catalog"
   },
   {
    "title": "شرح السعد على العقائد النسفية ويليه حاشية الخيالي",
@@ -2329,15 +1330,6 @@
    "type": "poetry",
    "bytes": 80973,
    "path": "poetry/Ajbīyah. al Salām la ki yā Maryam. [أجبية]. السلام لك يا مريم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Ḥāshiyah 'alaʹ al Ḥāshiyah al Khafarīyah",
-   "author": "",
-   "type": "poetry",
-   "bytes": 89228,
-   "path": "poetry/Ḥāshiyah 'alaʹ al Ḥāshiyah al Khafarīyah.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -2378,15 +1370,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "نظم الدرر فى سلك شق القمر",
-   "author": "",
-   "type": "poetry",
-   "bytes": 84662,
-   "path": "poetry/نظم الدرر فى سلك شق القمر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شرح العقائد النسفى",
    "author": "",
    "type": "poetry",
@@ -2394,24 +1377,6 @@
    "path": "poetry/شرح العقائد النسفى.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "شرح العقائد الجلالى، وحل المعاقد فى شرح العقائد، وحا لجائسى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 82311,
-   "path": "poetry/شرح العقائد الجلالى، وحل المعاقد فى شرح العقائد، وحا لجائسى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Diwan-e-farsi Hadrat Khwaja Meer Dard",
-   "author": "Dard, Meer",
-   "type": "poetry",
-   "bytes": 81914,
-   "path": "poetry/Diwan-e-farsi Hadrat Khwaja Meer Dard.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286821",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب 0839 شذرات الذهب من فوائد الطلب",
@@ -2459,24 +1424,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "فيض الرحمن فى تسهيل الفرقان",
-   "author": "",
-   "type": "poetry",
-   "bytes": 76657,
-   "path": "poetry/فيض الرحمن فى تسهيل الفرقان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا مجموع صلوات واوراد سيدى مصطفى البكرى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 76470,
-   "path": "poetry/هذا مجموع صلوات واوراد سيدى مصطفى البكرى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب تحقيق القول في مسألة عيسى كلمة الله و القرآن كلام الله ابن تيمية",
    "author": "",
    "type": "poetry",
@@ -2502,33 +1449,6 @@
    "path": "poetry/اللمعة في تكذيب الردعة.txt",
    "source_catalog": "https://archive.org/details/unset0000unse_w1h7",
    "title_source": "catalog"
-  },
-  {
-   "title": "مترجم الحزب الاعظم",
-   "author": "",
-   "type": "poetry",
-   "bytes": 73436,
-   "path": "poetry/مترجم الحزب الاعظم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Majmūʻah. [مجموعة]",
-   "author": "Sanūsī, Muḥammad ibn Yūsuf, approximately 1427-approximately 1490 سنوسي، محمد بن يوسف،",
-   "type": "poetry",
-   "bytes": 71617,
-   "path": "poetry/Majmūʻah. [مجموعة].txt",
-   "source_catalog": "https://archive.org/details/lewis_o_035",
-   "title_source": "catalog"
-  },
-  {
-   "title": "شرح الرسالة العضدية، المسمى، بالهدية المختارية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 70258,
-   "path": "poetry/شرح الرسالة العضدية، المسمى، بالهدية المختارية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "حقيقة الاسلام",
@@ -2585,38 +1505,11 @@
    "title_source": "filename"
   },
   {
-   "title": "روح الادب من كلام العرب",
-   "author": "Bahr ul uloom Hazrath Mohammed Abdul Qadeer Siddiqui Hasrat r.a",
-   "type": "poetry",
-   "bytes": 64455,
-   "path": "poetry/روح الادب من كلام العرب.txt",
-   "source_catalog": "https://archive.org/details/20261112_20261112_0653",
-   "title_source": "catalog"
-  },
-  {
-   "title": "حاشية قول أحمد على حاشية الخيالي على شرح العقائد النسفية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 64302,
-   "path": "poetry/حاشية قول أحمد على حاشية الخيالي على شرح العقائد النسفية.txt",
-   "source_catalog": "https://archive.org/details/1509202316210315092023162103",
-   "title_source": "catalog"
-  },
-  {
    "title": "Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalāh ʻalá al Nabī al mukhtār",
    "author": "",
    "type": "poetry",
    "bytes": 56768,
    "path": "poetry/Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalāh ʻalá al Nabī al mukhtār.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "تاريخ الفنون الجميلة فى القرون الوسطى",
-   "author": "",
-   "type": "poetry",
-   "bytes": 63800,
-   "path": "poetry/تاريخ الفنون الجميلة فى القرون الوسطى.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -2648,15 +1541,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الميزان العادل بين الحق والباطل رسالة مكتبية فى الف تابيين",
-   "author": "",
-   "type": "poetry",
-   "bytes": 59901,
-   "path": "poetry/الميزان العادل بين الحق والباطل رسالة مكتبية فى الف تابيين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "Hādhihi al risālah al anīqah al wajīzah fī taḥqīq waḥdat al wujūd, al musammá bi al Rawḍ al majūd",
    "author": "",
    "type": "poetry",
@@ -2675,15 +1559,6 @@
    "title_source": "filename"
   },
   {
-   "title": "دلائل",
-   "author": "",
-   "type": "poetry",
-   "bytes": 56373,
-   "path": "poetry/دلائل.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "Devotional - harris035",
    "author": "",
    "type": "poetry",
@@ -2691,15 +1566,6 @@
    "path": "poetry/Devotional - harris035.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1917 - 1919: Iss 194",
-   "author": "",
-   "type": "poetry",
-   "bytes": 54048,
-   "path": "poetry/Al-Giblah 1917 - 1919 Iss 194.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1917-1919_194",
-   "title_source": "catalog"
   },
   {
    "title": "Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalāh ʻalá al nabī al mukhtār - ldpd14230691",
@@ -2720,15 +1586,6 @@
    "title_source": "filename"
   },
   {
-   "title": "دلائل الخيرات",
-   "author": "",
-   "type": "poetry",
-   "bytes": 50512,
-   "path": "poetry/دلائل الخيرات.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "المغني في مادة العلوم الإسلامية 1",
    "author": "",
    "type": "poetry",
@@ -2736,15 +1593,6 @@
    "path": "poetry/المغني في مادة العلوم الإسلامية 1.txt",
    "source_catalog": "https://archive.org/details/1_20210505_20210505_1606",
    "title_source": "catalog"
-  },
-  {
-   "title": "دلائل الخيرات",
-   "author": "",
-   "type": "poetry",
-   "bytes": 49664,
-   "path": "poetry/دلائل الخيرات (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الاصول التلاتة و القواعد الاربعة و شروط الصلاة محمد بن عبد الوهاب كتاب",
@@ -2783,84 +1631,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 47146,
-   "path": "poetry/كتب.txt",
-   "source_catalog": "https://archive.org/details/10432_201809",
-   "title_source": "catalog"
-  },
-  {
-   "title": "دلائل الخيرات",
-   "author": "",
-   "type": "poetry",
-   "bytes": 47005,
-   "path": "poetry/دلائل الخيرات (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "دلائل الخيرات",
-   "author": "",
-   "type": "poetry",
-   "bytes": 46860,
-   "path": "poetry/دلائل الخيرات (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "‫‬ 1الأخلاق الإسلامية وأصولها العقدية بين مسكويه وابن تيميةالكتابة العربية Benamor.belgacem",
    "author": "",
    "type": "poetry",
    "bytes": 46583,
    "path": "poetry/‫‬ 1الأخلاق الإسلامية وأصولها العقدية بين مسكويه وابن تيميةالكتابة العربية Benamor.belgacem (2).txt",
    "source_catalog": "https://archive.org/details/11Benamor.belgacem_201703",
-   "title_source": "catalog"
-  },
-  {
-   "title": "اوصاف الاشراف",
-   "author": "",
-   "type": "poetry",
-   "bytes": 46485,
-   "path": "poetry/اوصاف الاشراف.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Umm Al-Qura 1924 - 1926: Iss 61",
-   "author": "",
-   "type": "poetry",
-   "bytes": 45995,
-   "path": "poetry/Umm Al-Qura 1924 - 1926 Iss 61.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1924-1926_61",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al-Qura 1926 - 1928: Iss 97",
-   "author": "",
-   "type": "poetry",
-   "bytes": 45750,
-   "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 97.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_97_0",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al Qura 1924 1926 Iss 61 - simummalqura",
-   "author": "",
-   "type": "poetry",
-   "bytes": 45631,
-   "path": "poetry/Umm Al Qura 1924 1926 Iss 61 - simummalqura.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1917 - 1919: Iss 177",
-   "author": "",
-   "type": "poetry",
-   "bytes": 45439,
-   "path": "poetry/Al-Giblah 1917 - 1919 Iss 177.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1917-1919_177",
    "title_source": "catalog"
   },
   {
@@ -2873,48 +1649,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al Giblah 1917 1919 Iss 177 - simalgiblah1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 45037,
-   "path": "poetry/Al Giblah 1917 1919 Iss 177 - simalgiblah1.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "البيان المفيد فيما اتفق عليه علماء مكة ونجد من عقائد التوحيد",
    "author": "",
    "type": "poetry",
    "bytes": 44696,
    "path": "poetry/البيان المفيد فيما اتفق عليه علماء مكة ونجد من عقائد التوحيد.txt",
    "source_catalog": "https://archive.org/details/1_20201101_20201101",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al-Qura 1926 - 1928: Iss 97",
-   "author": "",
-   "type": "poetry",
-   "bytes": 44453,
-   "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 97 (2).txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_97",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al Qura 1926 1928 Iss 97 - simummalqura",
-   "author": "",
-   "type": "poetry",
-   "bytes": 44182,
-   "path": "poetry/Umm Al Qura 1926 1928 Iss 97 - simummalqura.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1917 - 1919: Iss 149",
-   "author": "",
-   "type": "poetry",
-   "bytes": 44161,
-   "path": "poetry/Al-Giblah 1917 - 1919 Iss 149.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1917-1919_149",
    "title_source": "catalog"
   },
   {
@@ -2927,33 +1667,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "عقائد السنية",
-   "author": "",
-   "type": "poetry",
-   "bytes": 43615,
-   "path": "poetry/عقائد السنية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al Giblah 1917 1919 Iss 149 - simalgiblah1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 43478,
-   "path": "poetry/Al Giblah 1917 1919 Iss 149 - simalgiblah1.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "وظائف الشاد، المسمى، انتخاب الانوار",
-   "author": "",
-   "type": "poetry",
-   "bytes": 43363,
-   "path": "poetry/وظائف الشاد، المسمى، انتخاب الانوار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "إسراج الخيول بنظم القواعد الأربع وثلاثة الأصول",
    "author": "",
    "type": "poetry",
@@ -2961,33 +1674,6 @@
    "path": "poetry/إسراج الخيول بنظم القواعد الأربع وثلاثة الأصول.txt",
    "source_catalog": "https://archive.org/details/112Pdf_201812",
    "title_source": "catalog"
-  },
-  {
-   "title": "Al Giblah 1919 1920 Iss 310 - simalgiblah1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 43282,
-   "path": "poetry/Al Giblah 1919 1920 Iss 310 - simalgiblah1.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Umm Al-Qura 1926 - 1928: Iss 159",
-   "author": "",
-   "type": "poetry",
-   "bytes": 42587,
-   "path": "poetry/Umm Al-Qura 1926 - 1928 Iss 159.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1926-1928_159_0",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al Qura 1926 1928 Iss 159 - simummalqura",
-   "author": "",
-   "type": "poetry",
-   "bytes": 42349,
-   "path": "poetry/Umm Al Qura 1926 1928 Iss 159 - simummalqura.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الدروس المهمة لعامة الأمة نسخة 1 1 ( 1)",
@@ -3008,38 +1694,11 @@
    "title_source": "filename"
   },
   {
-   "title": "Umm Al-Qura 1924 - 1926: Iss 72",
-   "author": "",
-   "type": "poetry",
-   "bytes": 41548,
-   "path": "poetry/Umm Al-Qura 1924 - 1926 Iss 72.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1924-1926_72_0",
-   "title_source": "catalog"
-  },
-  {
    "title": "مطالب الفرقان",
    "author": "",
    "type": "poetry",
    "bytes": 39540,
    "path": "poetry/مطالب الفرقان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Umm Al-Qura 1924 - 1926: Iss 27",
-   "author": "",
-   "type": "poetry",
-   "bytes": 39315,
-   "path": "poetry/Umm Al-Qura 1924 - 1926 Iss 27 (2).txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1924-1926_27",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al Giblah 1919 1920 Iss 274 - simalgiblah1",
-   "author": "",
-   "type": "poetry",
-   "bytes": 38531,
-   "path": "poetry/Al Giblah 1919 1920 Iss 274 - simalgiblah1.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -3058,15 +1717,6 @@
    "type": "poetry",
    "bytes": 32258,
    "path": "poetry/Devotional - bv048.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "إغاثة اللهفا و مؤنسة الولهان–الشيخ محمد السمان البكري",
-   "author": "",
-   "type": "poetry",
-   "bytes": 35029,
-   "path": "poetry/إغاثة اللهفا و مؤنسة الولهان–الشيخ محمد السمان البكري.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -3098,15 +1748,6 @@
    "title_source": "filename"
   },
   {
-   "title": "[ of prayers for Christians in Arabic]",
-   "author": "",
-   "type": "poetry",
-   "bytes": 33634,
-   "path": "poetry/[ of prayers for Christians in Arabic].txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "تقريب الطحاوية نسخة 1 ( 1)",
    "author": "Shaykh Haytham Sarhaan",
    "type": "poetry",
@@ -3114,15 +1755,6 @@
    "path": "poetry/تقريب الطحاوية نسخة 1 ( 1).txt",
    "source_catalog": "https://archive.org/details/1-1_20250814_20250814_1454",
    "title_source": "catalog"
-  },
-  {
-   "title": "[ of prayers for Christians in Arabic]",
-   "author": "",
-   "type": "poetry",
-   "bytes": 32855,
-   "path": "poetry/[ of prayers for Christians in Arabic] (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "أصول الدين الإسلامي",
@@ -3159,15 +1791,6 @@
    "path": "poetry/أختاه إن وعد الله حق.txt",
    "source_catalog": "https://archive.org/details/0061Pdf_201807",
    "title_source": "catalog"
-  },
-  {
-   "title": "انيس المؤمنين",
-   "author": "",
-   "type": "poetry",
-   "bytes": 30719,
-   "path": "poetry/انيس المؤمنين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "[Devotional ] - lewiso171",
@@ -3233,15 +1856,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Jihat al waḥdah. جهة الوحدة",
-   "author": "",
-   "type": "poetry",
-   "bytes": 25540,
-   "path": "poetry/Jihat al waḥdah. جهة الوحدة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "[Collection of prayers] - ldpd13893002",
    "author": "",
    "type": "poetry",
@@ -3260,39 +1874,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Barid Al Hijaz 1924 - 1925: Vol 1-2 Iss 14",
-   "author": "",
-   "type": "poetry",
-   "bytes": 24459,
-   "path": "poetry/Barid Al Hijaz 1924 - 1925 Vol 1-2 Iss 14.txt",
-   "source_catalog": "https://archive.org/details/sim_barid-al-hijaz_1924-1925_1-2_14",
-   "title_source": "catalog"
-  },
-  {
    "title": "أحكام الوقف والوصية والفرق بينهما",
    "author": "",
    "type": "poetry",
    "bytes": 24367,
    "path": "poetry/أحكام الوقف والوصية والفرق بينهما.txt",
    "source_catalog": "https://archive.org/details/0054Pdf_201807",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 14 - simbaridalhi",
-   "author": "",
-   "type": "poetry",
-   "bytes": 24144,
-   "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 14 - simbaridalhi.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Al-Giblah 1919 - 1920: Iss 325",
-   "author": "",
-   "type": "poetry",
-   "bytes": 24122,
-   "path": "poetry/Al-Giblah 1919 - 1920 Iss 325.txt",
-   "source_catalog": "https://archive.org/details/sim_al-giblah_1919-1920_325",
    "title_source": "catalog"
   },
   {
@@ -3303,15 +1890,6 @@
    "path": "poetry/الطحاوية.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "رسالة ' تحكيم القوانين ' - الشيخ محمد بن إبراهيم آل الشيخ",
-   "author": "محمد بن إبراهيم آل الشيخ",
-   "type": "poetry",
-   "bytes": 22973,
-   "path": "poetry/رسالة ' تحكيم القوانين ' - الشيخ محمد بن إبراهيم آل الشيخ.txt",
-   "source_catalog": "https://archive.org/details/20210325_20210325_0107",
-   "title_source": "catalog"
   },
   {
    "title": "الجوهرة في التوحيد",
@@ -3328,15 +1906,6 @@
    "type": "poetry",
    "bytes": 22286,
    "path": "poetry/اصول السماع عربى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al 'Aqā'id al Nasafīyah",
-   "author": "",
-   "type": "poetry",
-   "bytes": 20193,
-   "path": "poetry/al 'Aqā'id al Nasafīyah.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -3368,39 +1937,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "At Tazkirah Le Aal E Muhammad Al Khira",
-   "author": "Hibtuddin Muhammad Al Husaini",
-   "type": "poetry",
-   "bytes": 15249,
-   "path": "poetry/At Tazkirah Le Aal E Muhammad Al Khira.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324208",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب 0016 130 طريقة في تربية الأبناء",
    "author": "",
    "type": "poetry",
    "bytes": 15068,
    "path": "poetry/كتاب 0016 130 طريقة في تربية الأبناء.txt",
    "source_catalog": "https://archive.org/details/0016Pdf130",
-   "title_source": "catalog"
-  },
-  {
-   "title": "اعانة المجدين في تصحيح الدين بشرح أم البراهين أم البراهين عقيدة أهل التوحيد الصغرى مخطوط السنوسي كتاب",
-   "author": "",
-   "type": "poetry",
-   "bytes": 14400,
-   "path": "poetry/اعانة المجدين في تصحيح الدين بشرح أم البراهين أم البراهين عقيدة أهل التوحيد الصغرى مخطوط السنوسي كتاب.txt",
-   "source_catalog": "https://archive.org/details/0198Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مقدمة مقدمات العلوم والمناهج - أنور الجندي",
-   "author": "",
-   "type": "poetry",
-   "bytes": 13967,
-   "path": "poetry/مقدمة مقدمات العلوم والمناهج - أنور الجندي.txt",
-   "source_catalog": "https://archive.org/details/0_20191007",
    "title_source": "catalog"
   },
   {
@@ -3485,15 +2027,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الإسلام والرسالات السماوية الدين عند الله الإسلام",
-   "author": "علوم إسلامية الثالثة ثانوي 2021",
-   "type": "poetry",
-   "bytes": 5545,
-   "path": "poetry/الإسلام والرسالات السماوية الدين عند الله الإسلام.txt",
-   "source_catalog": "https://archive.org/details/03_20201119_20201119",
-   "title_source": "catalog"
-  },
-  {
    "title": "الجزء الأول اللآلئ المضيئة - الجزء الأول - شمس الدين الشرفي",
    "author": "",
    "type": "prose",
@@ -3548,24 +2081,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا هو المجلد الاول من كتاب مجالس الموحدين فى ب عصومين",
-   "author": "\"الطباطبائى، محمد صادق\"",
-   "type": "prose",
-   "bytes": 3985719,
-   "path": "prose/هذا هو المجلد الاول من كتاب مجالس الموحدين فى ب عصومين.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-148766",
-   "title_source": "catalog"
-  },
-  {
-   "title": "هذا هو المجلد الاول من كتاب مجالس الموحدين فى ب عصومين",
-   "author": "",
-   "type": "prose",
-   "bytes": 3950190,
-   "path": "prose/هذا هو المجلد الاول من كتاب مجالس الموحدين فى ب عصومين (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "دستور العلماء أو جامع العلوم في اصطلاحات الفنون دستور العلماء - القاضي عبد النبي بن عبد الرسول الأحمد نكري",
    "author": "",
    "type": "prose",
@@ -3593,15 +2108,6 @@
    "title_source": "filename"
   },
   {
-   "title": "شرح جواهر النصوص فى حل كلمات الفصوص لسيدى ع دنا مح",
-   "author": "",
-   "type": "prose",
-   "bytes": 3229989,
-   "path": "prose/شرح جواهر النصوص فى حل كلمات الفصوص لسيدى ع دنا مح.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب الأمالي وهي المعروفة بالأمالي الخميسية الأمالي - المرشد يحيى بن الشجري",
    "author": "",
    "type": "prose",
@@ -3609,33 +2115,6 @@
    "path": "prose/كتاب الأمالي وهي المعروفة بالأمالي الخميسية الأمالي - المرشد يحيى بن الشجري.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "الهداية",
-   "author": "\"جاويش، عبد العزيز\"",
-   "type": "prose",
-   "bytes": 2893850,
-   "path": "prose/الهداية.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-177249",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الهداية",
-   "author": "",
-   "type": "prose",
-   "bytes": 2876802,
-   "path": "prose/الهداية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا مستند الشيعة فى احكام الشريعة",
-   "author": "\"نراقى، احمد بن محمد مهدى.\"",
-   "type": "prose",
-   "bytes": 2828031,
-   "path": "prose/هذا مستند الشيعة فى احكام الشريعة.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-170345",
-   "title_source": "catalog"
   },
   {
    "title": "al Manār. v.20 21",
@@ -3665,38 +2144,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجزء الثانى الرابع من كتاب الفتوحات المكية",
-   "author": "",
-   "type": "prose",
-   "bytes": 2715506,
-   "path": "prose/الجزء الثانى الرابع من كتاب الفتوحات المكية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "محلى ابن حزم - المجلد الأول",
    "author": "",
    "type": "prose",
    "bytes": 2708652,
    "path": "prose/محلى ابن حزم - المجلد الأول.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al-Manār. v.12",
-   "author": "",
-   "type": "prose",
-   "bytes": 2704870,
-   "path": "prose/al-Manār. v.12.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.15",
-   "author": "",
-   "type": "prose",
-   "bytes": 2640132,
-   "path": "prose/al Manār. v.15.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -3708,15 +2160,6 @@
    "path": "prose/التسعينية.txt",
    "source_catalog": "https://archive.org/details/01_025",
    "title_source": "catalog"
-  },
-  {
-   "title": "al-Manār. v.15",
-   "author": "",
-   "type": "prose",
-   "bytes": 2614727,
-   "path": "prose/al-Manār. v.15.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "al Manār. v.13",
@@ -3755,33 +2198,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الجزء الاول الرابع من حاشية العالم العلامة الحبر ا خام وش",
-   "author": "",
-   "type": "prose",
-   "bytes": 2477093,
-   "path": "prose/الجزء الاول الرابع من حاشية العالم العلامة الحبر ا خام وش.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الكتاب المستطاب، المسمى، لئالى الاخبار",
-   "author": "",
-   "type": "prose",
-   "bytes": 2476299,
-   "path": "prose/الكتاب المستطاب، المسمى، لئالى الاخبار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول الرابع من حاشية العالم العلامة الحبر ا خام وش",
-   "author": "",
-   "type": "prose",
-   "bytes": 2448699,
-   "path": "prose/الجزء الاول الرابع من حاشية العالم العلامة الحبر ا خام وش (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al-Manār. v.9",
    "author": "",
    "type": "prose",
@@ -3807,15 +2223,6 @@
    "path": "prose/كشف الأشرار شرح المنار للنسفي ونور الأنوار شرح المنار للميهوي.txt",
    "source_catalog": "https://archive.org/details/02-66618",
    "title_source": "catalog"
-  },
-  {
-   "title": "المنار",
-   "author": "",
-   "type": "prose",
-   "bytes": 2397703,
-   "path": "prose/المنار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الجلد الثانى الرابع من شرح الشفاء",
@@ -3926,15 +2333,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "إعلام الموقعين عن رب العالمين 01",
-   "author": "",
-   "type": "prose",
-   "bytes": 2164309,
-   "path": "prose/إعلام الموقعين عن رب العالمين 01.txt",
-   "source_catalog": "https://archive.org/details/01_20240508_20240508_0521",
-   "title_source": "catalog"
-  },
-  {
    "title": "أحمد بن إبراهيم بن عيسى",
    "author": "",
    "type": "prose",
@@ -3962,56 +2360,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر محلى ال يان",
-   "author": "",
-   "type": "prose",
-   "bytes": 2091306,
-   "path": "prose/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر محلى ال يان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.23",
-   "author": "",
-   "type": "prose",
-   "bytes": 2075906,
-   "path": "prose/al Manār. v.23.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al-Manār. v.23",
-   "author": "",
-   "type": "prose",
-   "bytes": 2051257,
-   "path": "prose/al-Manār. v.23.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al Manār. v.25",
    "author": "",
    "type": "prose",
    "bytes": 2045237,
    "path": "prose/al Manār. v.25.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "قلب الأدلة على الطوائف المضلة في توحيد الربوبية والأسماء والصفات",
-   "author": "",
-   "type": "prose",
-   "bytes": 2043764,
-   "path": "prose/قلب الأدلة على الطوائف المضلة في توحيد الربوبية والأسماء والصفات.txt",
-   "source_catalog": "https://archive.org/details/15TAQadiQlbDaleel3",
-   "title_source": "catalog"
-  },
-  {
-   "title": "al Manār. v.24",
-   "author": "",
-   "type": "prose",
-   "bytes": 2042250,
-   "path": "prose/al Manār. v.24.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4034,65 +2387,11 @@
    "title_source": "filename"
   },
   {
-   "title": "02 الإبانة الكبرى لابن بطة العكبري",
-   "author": "سراج الطريق",
-   "type": "prose",
-   "bytes": 2004877,
-   "path": "prose/02 الإبانة الكبرى لابن بطة العكبري.txt",
-   "source_catalog": "https://archive.org/details/01-02-110472_202207",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Shams al maʻārif al kubrá wa laṭāʼif al ʻawārif",
-   "author": "",
-   "type": "prose",
-   "bytes": 2003978,
-   "path": "prose/Shams al maʻārif al kubrá wa laṭāʼif al ʻawārif.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الابريز الذى تلقاه نجم العرفان الحافظ سيدى احمد بن ا",
-   "author": "",
-   "type": "prose",
-   "bytes": 1998898,
-   "path": "prose/كتاب الابريز الذى تلقاه نجم العرفان الحافظ سيدى احمد بن ا.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "النشر الطيب على شرح الشيخ الطيب على توحيد الإم جلد 1",
-   "author": "\"الوزاني، إدريس بن أحمد\"",
-   "type": "prose",
-   "bytes": 1990956,
-   "path": "prose/النشر الطيب على شرح الشيخ الطيب على توحيد الإم جلد 1.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-145014",
-   "title_source": "catalog"
-  },
-  {
    "title": "al Manār. v.34",
    "author": "",
    "type": "prose",
    "bytes": 1987773,
    "path": "prose/al Manār. v.34.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "النشر الطيب على شرح الشيخ الطيب على توحيد الإم جلد 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 1979010,
-   "path": "prose/النشر الطيب على شرح الشيخ الطيب على توحيد الإم جلد 1 (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الثانى من شرح جواهر النصوص فى حل كلمات ال ف بالل",
-   "author": "",
-   "type": "prose",
-   "bytes": 1966445,
-   "path": "prose/الجزء الثانى من شرح جواهر النصوص فى حل كلمات ال ف بالل.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4115,15 +2414,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الابريز الذى تلقاه نجم العرفان الحافظ سيدى احمد ب عبد",
-   "author": "",
-   "type": "prose",
-   "bytes": 1937952,
-   "path": "prose/كتاب الابريز الذى تلقاه نجم العرفان الحافظ سيدى احمد ب عبد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شرح أصول اعتقاد أهل السنة والجماعة من الكتاب والسنة وإجماع الصحابة اعتقاد أهل السنة - هبة الله اللالكائي",
    "author": "",
    "type": "prose",
@@ -4133,29 +2423,11 @@
    "title_source": "filename"
   },
   {
-   "title": "استنباطات الشيخ عبد الرحمن السعدي من القرآن الكريم عرض ودراسة",
-   "author": "",
-   "type": "prose",
-   "bytes": 1921599,
-   "path": "prose/استنباطات الشيخ عبد الرحمن السعدي من القرآن الكريم عرض ودراسة.txt",
-   "source_catalog": "https://archive.org/details/160757",
-   "title_source": "catalog"
-  },
-  {
    "title": "علم الاخلاق الى نيقوماخوس",
    "author": "",
    "type": "prose",
    "bytes": 1921273,
    "path": "prose/علم الاخلاق الى نيقوماخوس.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Manār. v.33",
-   "author": "",
-   "type": "prose",
-   "bytes": 1914933,
-   "path": "prose/al Manār. v.33.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4187,29 +2459,11 @@
    "title_source": "filename"
   },
   {
-   "title": "هذا مستند الشيعة فى احكام الشريعة",
-   "author": "\"نراقى، احمد بن محمد مهدى.\"",
-   "type": "prose",
-   "bytes": 1860732,
-   "path": "prose/هذا مستند الشيعة فى احكام الشريعة (2).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-168827",
-   "title_source": "catalog"
-  },
-  {
    "title": "فقه السنة",
    "author": "",
    "type": "prose",
    "bytes": 1841726,
    "path": "prose/فقه السنة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al Fiṭrah al salīmah",
-   "author": "",
-   "type": "prose",
-   "bytes": 1792763,
-   "path": "prose/al Fiṭrah al salīmah.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4223,87 +2477,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الانوار النعمانية فى بيان معرفة النشأة الانسانية",
-   "author": "",
-   "type": "prose",
-   "bytes": 1751992,
-   "path": "prose/كتاب الانوار النعمانية فى بيان معرفة النشأة الانسانية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر",
-   "author": "",
-   "type": "prose",
-   "bytes": 1749914,
-   "path": "prose/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر",
-   "author": "",
-   "type": "prose",
-   "bytes": 1744786,
-   "path": "prose/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الشافى فى الامامة والنقض عل كتاب المغنى",
-   "author": "\"الشريف المرتضى، علي بن الحسين\"",
-   "type": "prose",
-   "bytes": 1736193,
-   "path": "prose/كتاب الشافى فى الامامة والنقض عل كتاب المغنى.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-068294",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Al Mabsot",
-   "author": "Shamsud Deen Al Sarakhsi",
-   "type": "prose",
-   "bytes": 1733901,
-   "path": "prose/Al Mabsot.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.431725",
-   "title_source": "catalog"
-  },
-  {
-   "title": "[al Anwār al Nuʻmānīyah fī bayān maʻrifat al nashʼah al insānīyah",
-   "author": "",
-   "type": "prose",
-   "bytes": 1723611,
-   "path": "prose/[al Anwār al Nuʻmānīyah fī bayān maʻrifat al nashʼah al insānīyah.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الشافى فى الامامة والنقض عل كتاب المغنى",
-   "author": "",
-   "type": "prose",
-   "bytes": 1719259,
-   "path": "prose/كتاب الشافى فى الامامة والنقض عل كتاب المغنى (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Min majmat al-rasil al-kubrá",
-   "author": "Ibn Taymyah, Amad ibn Abd al-alm, 1263-1328",
-   "type": "prose",
-   "bytes": 1714133,
-   "path": "prose/Min majmat al-rasil al-kubrá.txt",
-   "source_catalog": "https://archive.org/details/minmajmatalrasil01ibntuoft",
-   "title_source": "catalog"
-  },
-  {
-   "title": "المنار",
-   "author": "",
-   "type": "prose",
-   "bytes": 1713871,
-   "path": "prose/المنار (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "موسوعة محاسن الاسلام والرد علي شبهات اللئام",
    "author": "",
    "type": "prose",
@@ -4313,47 +2486,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al Mabsot-1",
-   "author": "Shamsud Deen Al Sarakhsi",
-   "type": "prose",
-   "bytes": 1707654,
-   "path": "prose/Al Mabsot-1.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.431726",
-   "title_source": "catalog"
-  },
-  {
    "title": "كمال الدين وتمام النعمة - ابن بابويه، الشيخ الصدوق",
    "author": "",
    "type": "prose",
    "bytes": 1696882,
    "path": "prose/كمال الدين وتمام النعمة - ابن بابويه، الشيخ الصدوق.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "al-Manār. v.4",
-   "author": "",
-   "type": "prose",
-   "bytes": 1688103,
-   "path": "prose/al-Manār. v.4.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب اليواقيت والجواهر فى بيان عقائد الاكابر",
-   "author": "",
-   "type": "prose",
-   "bytes": 1676158,
-   "path": "prose/كتاب اليواقيت والجواهر فى بيان عقائد الاكابر (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب لطائف المنن والاخلاق فى بيان وجوب التحدث بنعمة ال الكبرى",
-   "author": "",
-   "type": "prose",
-   "bytes": 1638588,
-   "path": "prose/كتاب لطائف المنن والاخلاق فى بيان وجوب التحدث بنعمة ال الكبرى.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4484,15 +2621,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب المجلى الموسوم بمسلك الانهار والنور المنجى من الظلام",
-   "author": "",
-   "type": "prose",
-   "bytes": 1485555,
-   "path": "prose/كتاب المجلى الموسوم بمسلك الانهار والنور المنجى من الظلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "TAQadi Qlb Daleel 2",
    "author": "",
    "type": "prose",
@@ -4502,65 +2630,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "بغية المرتاد لابن تيمية",
-   "author": "",
-   "type": "prose",
-   "bytes": 1473965,
-   "path": "prose/بغية المرتاد لابن تيمية.txt",
-   "source_catalog": "https://archive.org/details/01_027",
-   "title_source": "catalog"
-  },
-  {
-   "title": "محاضرات تاريخ الامم الاسلامية الدولة العباسية",
-   "author": "",
-   "type": "prose",
-   "bytes": 1463252,
-   "path": "prose/محاضرات تاريخ الامم الاسلامية الدولة العباسية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول الثانى من كتاب الغنية لطالبى طريق الح عية وم",
-   "author": "",
-   "type": "prose",
-   "bytes": 1453262,
-   "path": "prose/الجزء الاول الثانى من كتاب الغنية لطالبى طريق الح عية وم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "مجلة التوحيد نسخة أخرى",
-   "author": "جروب مجلات قديمة -تلجرام",
-   "type": "prose",
-   "bytes": 1450940,
-   "path": "prose/مجلة التوحيد نسخة أخرى.txt",
-   "source_catalog": "https://archive.org/details/169017",
-   "title_source": "catalog"
-  },
-  {
    "title": "محاضرات تاريخ الامم الاسلامية الدولة العباسية",
    "author": "",
    "type": "prose",
    "bytes": 1446970,
    "path": "prose/محاضرات تاريخ الامم الاسلامية الدولة العباسية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "المقتطف",
-   "author": "",
-   "type": "prose",
-   "bytes": 1443081,
-   "path": "prose/المقتطف.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "المقتطف",
-   "author": "",
-   "type": "prose",
-   "bytes": 1440956,
-   "path": "prose/المقتطف (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -4607,24 +2681,6 @@
    "bytes": 1398554,
    "path": "prose/الأسماء والصفات للبيهقي.txt",
    "source_catalog": "https://archive.org/details/16_20250623",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الجلد الاول الثانى من شرح المقاصد مقاصد فى علم الكلام",
-   "author": "",
-   "type": "prose",
-   "bytes": 1398084,
-   "path": "prose/الجلد الاول الثانى من شرح المقاصد مقاصد فى علم الكلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "تلبيس الجهمية في تأسيس بدعهم الكلامية",
-   "author": "",
-   "type": "prose",
-   "bytes": 1398024,
-   "path": "prose/تلبيس الجهمية في تأسيس بدعهم الكلامية (2).txt",
-   "source_catalog": "https://archive.org/details/01_016",
    "title_source": "catalog"
   },
   {
@@ -4763,24 +2819,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مذكرات بنيتو موسوليني خواطر زعيم",
-   "author": "Maktbty",
-   "type": "prose",
-   "bytes": 1323964,
-   "path": "prose/مذكرات بنيتو موسوليني خواطر زعيم.txt",
-   "source_catalog": "https://archive.org/details/01-1_20200902",
-   "title_source": "catalog"
-  },
-  {
-   "title": "إثبات الهداة بالنصوص و المعجزات",
-   "author": "شيخنا محمد بن الحسن الحر العاملي م 1104ه‍",
-   "type": "prose",
-   "bytes": 1319805,
-   "path": "prose/إثبات الهداة بالنصوص و المعجزات.txt",
-   "source_catalog": "https://archive.org/details/03_20240516_20240516_1045",
-   "title_source": "catalog"
-  },
-  {
    "title": "المغني في أبواب التوحيد والعدل للقاضي عبد الجبار",
    "author": "",
    "type": "prose",
@@ -4826,15 +2864,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "خزينة الاسرار جليلة الاذكار",
-   "author": "",
-   "type": "prose",
-   "bytes": 1280313,
-   "path": "prose/خزينة الاسرار جليلة الاذكار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "سلسلة مدرسة الدعاة 01 كتاب 1857",
    "author": "",
    "type": "prose",
@@ -4859,15 +2888,6 @@
    "bytes": 1268885,
    "path": "prose/كتاب الشيخ محمد زاهد الكوثري مجموعة المقدمات.txt",
    "source_catalog": "https://archive.org/details/010347_201802",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Jaama Al Usool",
-   "author": "Al Sheikh Ahmad Zia Uddin Al Kamshkhanli Al Naqshbandi",
-   "type": "prose",
-   "bytes": 1266132,
-   "path": "prose/Jaama Al Usool.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.431387",
    "title_source": "catalog"
   },
   {
@@ -4898,24 +2918,6 @@
    "title_source": "filename"
   },
   {
-   "title": "المطالع والأصول ج 01",
-   "author": "",
-   "type": "prose",
-   "bytes": 1258511,
-   "path": "prose/المطالع والأصول ج 01.txt",
-   "source_catalog": "https://archive.org/details/01_20220301_20220301_1853",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الحلل السندسية- دار الكتب العلمية",
-   "author": "",
-   "type": "prose",
-   "bytes": 1257514,
-   "path": "prose/الحلل السندسية- دار الكتب العلمية.txt",
-   "source_catalog": "https://archive.org/details/0378038",
-   "title_source": "catalog"
-  },
-  {
    "title": "rafʿ al-ištibāh",
    "author": "",
    "type": "prose",
@@ -4931,15 +2933,6 @@
    "bytes": 1249788,
    "path": "prose/إسلام بلا مذاهب الشكعة Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0062ZPdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "فتاوى النبي في العقيدة 01",
-   "author": "",
-   "type": "prose",
-   "bytes": 1247017,
-   "path": "prose/فتاوى النبي في العقيدة 01.txt",
-   "source_catalog": "https://archive.org/details/01_20230914_202309",
    "title_source": "catalog"
   },
   {
@@ -5015,24 +3008,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Hādhā Sharḥ Fuṣūṣ al ḥikam lil Shaykh Muḥyī al Dīn Abī ʻAbd Allāh Muḥammad ibn ʻAlī al maʻrūf bi Ibn ʻArab",
-   "author": "",
-   "type": "prose",
-   "bytes": 1224235,
-   "path": "prose/Hādhā Sharḥ Fuṣūṣ al ḥikam lil Shaykh Muḥyī al Dīn Abī ʻAbd Allāh Muḥammad ibn ʻAlī al maʻrūf bi Ibn ʻAra.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Hādhā Sharḥ Fuṣūṣ al ḥikam lil Shaykh Muḥyī al Dīn Abī ʻAbd Allāh Muḥammad ibn ʻAlī al maʻrūf bi Ibn ʻArabī al Ṭ",
-   "author": "",
-   "type": "prose",
-   "bytes": 1224235,
-   "path": "prose/Hādhā Sharḥ Fuṣūṣ al ḥikam lil Shaykh Muḥyī al Dīn Abī ʻAbd Allāh Muḥammad ibn ʻAlī al maʻrūf bi Ibn ʻAra (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الاذكار المنتخبة من كلام سيد الابرار صلى الله عليه وسلم",
    "author": "",
    "type": "prose",
@@ -5047,24 +3022,6 @@
    "type": "prose",
    "bytes": 1220265,
    "path": "prose/الاذكار المنتخبة من كلام سيد الابرار صلى الله عليه وسلم (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من شرح العالم العلامة والبحر الفهامة وحي هيم",
-   "author": "",
-   "type": "prose",
-   "bytes": 1219846,
-   "path": "prose/الجزء الاول من شرح العالم العلامة والبحر الفهامة وحي هيم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من شرح العالم العلامة والبحر الفهامة وحي هيم",
-   "author": "",
-   "type": "prose",
-   "bytes": 1216929,
-   "path": "prose/الجزء الاول من شرح العالم العلامة والبحر الفهامة وحي هيم (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -5141,24 +3098,6 @@
    "title_source": "filename"
   },
   {
-   "title": "مذهب أهل التفويض في نصوص الصفات نسخة كاملة الطبعة الثالثة 1445",
-   "author": "",
-   "type": "prose",
-   "bytes": 1176014,
-   "path": "prose/مذهب أهل التفويض في نصوص الصفات نسخة كاملة الطبعة الثالثة 1445.txt",
-   "source_catalog": "https://archive.org/details/1445_20250220",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب لوائح الانوار البهية وسواطع الاسرار الاثرية لشرح الدرة",
-   "author": "",
-   "type": "prose",
-   "bytes": 1173896,
-   "path": "prose/كتاب لوائح الانوار البهية وسواطع الاسرار الاثرية لشرح الدرة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الآلئ البهية في شرح العقيدة الواسطية (الجزء الأول)",
    "author": "تقي الدين أحمد بن عبد الحليم بن عبد السلام ابن تيمية",
    "type": "prose",
@@ -5186,15 +3125,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "تلبيس الجهمية في تأسيس بدعهم الكلامية",
-   "author": "",
-   "type": "prose",
-   "bytes": 1159404,
-   "path": "prose/تلبيس الجهمية في تأسيس بدعهم الكلامية (5).txt",
-   "source_catalog": "https://archive.org/details/01_015",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب الحيوان في القرآن الكريم زغلول النجار",
    "author": "",
    "type": "prose",
@@ -5219,15 +3149,6 @@
    "bytes": 1149229,
    "path": "prose/جهود الشيخ العلامة محمد عبد الله الكافي القرشي (ت 1379هـ) في تقرير العقيدة السلفية والرد على المخالفين جاهد حسن المداني.txt",
    "source_catalog": "https://archive.org/details/1379_20250314",
-   "title_source": "catalog"
-  },
-  {
-   "title": "إعلام الموقعين عن رب العالمين 02",
-   "author": "",
-   "type": "prose",
-   "bytes": 1145602,
-   "path": "prose/إعلام الموقعين عن رب العالمين 02.txt",
-   "source_catalog": "https://archive.org/details/02_20240508_202405",
    "title_source": "catalog"
   },
   {
@@ -5366,15 +3287,6 @@
    "title_source": "filename"
   },
   {
-   "title": "إعلام الموقعين عن رب العالمين 03",
-   "author": "",
-   "type": "prose",
-   "bytes": 1113040,
-   "path": "prose/إعلام الموقعين عن رب العالمين 03.txt",
-   "source_catalog": "https://archive.org/details/03_20240508_202405",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب الملل والنحل = of religions and philosophical sects",
    "author": "",
    "type": "prose",
@@ -5420,15 +3332,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الوصايا المنهجية لمتبعي السنة النبوية",
-   "author": "ربيع بن هادي عمير المدخلي",
-   "type": "prose",
-   "bytes": 1101706,
-   "path": "prose/الوصايا المنهجية لمتبعي السنة النبوية.txt",
-   "source_catalog": "https://archive.org/details/salafiyah-alwsaya-almnhjyh-lmtbay-alsnh-al-b49",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب موقف المدرسة العقلية من السنة",
    "author": "",
    "type": "prose",
@@ -5453,15 +3356,6 @@
    "bytes": 1090195,
    "path": "prose/الاعمال الكاملة لجمال الدين الافغاني 01.txt",
    "source_catalog": "https://archive.org/details/01_20191226_20191226_1754",
-   "title_source": "catalog"
-  },
-  {
-   "title": "thr al-aqq alá al-khalq f radd al-khilft ilá madhhab al-aqq min ul al-tawd",
-   "author": "Ibn al-Wazr, Muammad ibn Ibrhm, 1373 or 4-1436",
-   "type": "prose",
-   "bytes": 1084396,
-   "path": "prose/thr al-aqq alá al-khalq f radd al-khilft ilá madhhab al-aqq min ul al-tawd.txt",
-   "source_catalog": "https://archive.org/details/thralaqqalalkh00ibna",
    "title_source": "catalog"
   },
   {
@@ -5501,15 +3395,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "شرح جواهر النصوص فى حل كلمات الفصوص لسيدى ع دنا مح",
-   "author": "",
-   "type": "prose",
-   "bytes": 1051460,
-   "path": "prose/شرح جواهر النصوص فى حل كلمات الفصوص لسيدى ع دنا مح (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "عقيدة اهل السنة والجماعة فى الصحابة واهل البيت و عشرية",
    "author": "",
    "type": "prose",
@@ -5533,15 +3418,6 @@
    "type": "prose",
    "bytes": 1044617,
    "path": "prose/الجزء الاول الثامن من كتاب المواقف (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 1043384,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (4).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -5591,24 +3467,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 1015703,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (5).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 1012466,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (6).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "ربيع أول 1446هـ 2 كتاب اقرأ",
    "author": "",
    "type": "prose",
@@ -5616,15 +3474,6 @@
    "path": "prose/ربيع أول 1446هـ 2 كتاب اقرأ.txt",
    "source_catalog": "https://archive.org/details/1446-2",
    "title_source": "catalog"
-  },
-  {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 1011201,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (7).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "منهجُ أهلِ السُّنَّةِ في نقضِ شُبَه أهلِ الأهواءِ والبِدعةِ 1",
@@ -5735,15 +3584,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الجزء الاول من كتاب الهدى الى دين المصطفى",
-   "author": "\"بلاغى، محمد جواد\"",
-   "type": "prose",
-   "bytes": 974271,
-   "path": "prose/الجزء الاول من كتاب الهدى الى دين المصطفى.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-118678",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب أخلاق الوزيرين لأبي حيان التوحيدي",
    "author": "",
    "type": "prose",
@@ -5762,29 +3602,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجزء الاول من كتاب الهدى الى دين المصطفى",
-   "author": "",
-   "type": "prose",
-   "bytes": 967759,
-   "path": "prose/الجزء الاول من كتاب الهدى الى دين المصطفى (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الشرح والإبانة على أصول السنة والديانة",
    "author": "",
    "type": "prose",
    "bytes": 967274,
    "path": "prose/الشرح والإبانة على أصول السنة والديانة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول من كتاب الهدى الى دين المصطفى",
-   "author": "",
-   "type": "prose",
-   "bytes": 961800,
-   "path": "prose/الجزء الاول من كتاب الهدى الى دين المصطفى (3).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -5807,38 +3629,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "مرات العقول فى علم الاصول، الملقب، بعماد الاسلام ف الكلام",
-   "author": "",
-   "type": "prose",
-   "bytes": 948059,
-   "path": "prose/مرات العقول فى علم الاصول، الملقب، بعماد الاسلام ف الكلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "عقيدة المؤمن",
-   "author": "",
-   "type": "prose",
-   "bytes": 945798,
-   "path": "prose/عقيدة المؤمن (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "علم الاخلاق الى نيقوماخوس",
    "author": "",
    "type": "prose",
    "bytes": 940670,
    "path": "prose/علم الاخلاق الى نيقوماخوس (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا هو الكتاب المستطاب، المسمى، ينابيع المودة",
-   "author": "",
-   "type": "prose",
-   "bytes": 937306,
-   "path": "prose/هذا هو الكتاب المستطاب، المسمى، ينابيع المودة (3).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -5870,15 +3665,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا كتاب التوضيح عن توحيد الخلاق فى جواب اهل ال شيخ مح",
-   "author": "",
-   "type": "prose",
-   "bytes": 924425,
-   "path": "prose/هذا كتاب التوضيح عن توحيد الخلاق فى جواب اهل ال شيخ مح.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب شرح الطحاوية فى العقيدة السلفية",
    "author": "",
    "type": "prose",
@@ -5897,24 +3683,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Durratut Taj Leghirratid Dabaj,",
-   "author": "Shirazi,q,m,b,d,m,",
-   "type": "prose",
-   "bytes": 917533,
-   "path": "prose/Durratut Taj Leghirratid Dabaj,.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286387",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الجزء الاول الثانى من كتاب الدليل الصادق على وج ومنكرى",
-   "author": "",
-   "type": "prose",
-   "bytes": 915568,
-   "path": "prose/الجزء الاول الثانى من كتاب الدليل الصادق على وج ومنكرى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الإبانة الصغرى الطبعة الرابعة كتاب",
    "author": "",
    "type": "prose",
@@ -5929,15 +3697,6 @@
    "type": "prose",
    "bytes": 910070,
    "path": "prose/الولاء والبراء فى الاسلام من مفاهيم عقيدة السلف.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 908896,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (8).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -5985,15 +3744,6 @@
    "path": "prose/مجلة كلية الدعوة الاسلامية.txt",
    "source_catalog": "https://archive.org/details/1920188",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الذخائرو الاعلاق فى اداب النفوس ومكارم الاخلاق",
-   "author": "",
-   "type": "prose",
-   "bytes": 899116,
-   "path": "prose/كتاب الذخائرو الاعلاق فى اداب النفوس ومكارم الاخلاق.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "أقوال التابعين المتعلقة بالملائكة والكتب والرسل واليوم الآخر (جمع ودراسة وتحقيق). كتاب",
@@ -6104,15 +3854,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مجموعة محاضر دور انعقاد الجمعية العمومية سنة 1912",
-   "author": "",
-   "type": "prose",
-   "bytes": 857467,
-   "path": "prose/مجموعة محاضر دور انعقاد الجمعية العمومية سنة 1912.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "من مؤلفات العلامة الحلي - العلامة الحلي",
    "author": "",
    "type": "prose",
@@ -6140,15 +3881,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "شرح عقائد جلالى حل المعاقد ؛ ملا باقر جائسى ؛ حاش نظامية",
-   "author": "",
-   "type": "prose",
-   "bytes": 852503,
-   "path": "prose/شرح عقائد جلالى حل المعاقد ؛ ملا باقر جائسى ؛ حاش نظامية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الكتاب 2 تأملات Merged",
    "author": "",
    "type": "prose",
@@ -6164,15 +3896,6 @@
    "bytes": 848798,
    "path": "prose/الماسونية ذلك العالم المجهول دراسة في الأسرار التنظيمية لليهودية العالمية كتاب صيغة مصورة 000057.txt",
    "source_catalog": "https://archive.org/details/000057_201810",
-   "title_source": "catalog"
-  },
-  {
-   "title": "موافقة شيخ الإسلام ابن تيمية لأئمة السلف في تقرير القواعد والضوابط المتعلقة بباب الأسماء والصفات",
-   "author": "",
-   "type": "prose",
-   "bytes": 848738,
-   "path": "prose/موافقة شيخ الإسلام ابن تيمية لأئمة السلف في تقرير القواعد والضوابط المتعلقة بباب الأسماء والصفات.txt",
-   "source_catalog": "https://archive.org/details/1_20250210_20250210_1539",
    "title_source": "catalog"
   },
   {
@@ -6235,15 +3958,6 @@
    "type": "prose",
    "bytes": 828879,
    "path": "prose/التبيان فى اقسام القران.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "اكمال الدين واتمام النعمة فى اثبات النعمة وكشف الحيرة",
-   "author": "",
-   "type": "prose",
-   "bytes": 828482,
-   "path": "prose/اكمال الدين واتمام النعمة فى اثبات النعمة وكشف الحيرة.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -6320,15 +4034,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذه تقاييد على شرح الشيخ عبد السلام اللقانى لجوهرة والده",
-   "author": "",
-   "type": "prose",
-   "bytes": 815531,
-   "path": "prose/هذه تقاييد على شرح الشيخ عبد السلام اللقانى لجوهرة والده.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شرح العقيدة الواسطية لشيخ الإسلام ابن تيمية ابن عثيمين ج 1",
    "author": "",
    "type": "prose",
@@ -6365,24 +4070,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الفتح الربانى والفيض الرحمانى",
-   "author": "",
-   "type": "prose",
-   "bytes": 807435,
-   "path": "prose/كتاب الفتح الربانى والفيض الرحمانى (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Syrtu Alnby Cllahu Elyhi W Slm Aljuzaau Alvany",
-   "author": "Alaimam Abw Muh’m~d Ebdu Almlik",
-   "type": "prose",
-   "bytes": 806402,
-   "path": "prose/Syrtu Alnby Cllahu Elyhi W Slm Aljuzaau Alvany.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.362231",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب القاضي أبو يعلى وكتابه مسائل الإيمان",
    "author": "",
    "type": "prose",
@@ -6416,15 +4103,6 @@
    "bytes": 794026,
    "path": "prose/الأربعين في أصول الدين.txt",
    "source_catalog": "https://archive.org/details/1_20250413_20250413_1925",
-   "title_source": "catalog"
-  },
-  {
-   "title": "المورد العذب الزلال فيما انتقد على بعض المناهج الدعوية من العقائد والأعمال لفضيلة الشيخ العلامة / أحمد بن يحيى النجمي رحمه الله",
-   "author": "",
-   "type": "prose",
-   "bytes": 793045,
-   "path": "prose/المورد العذب الزلال فيما انتقد على بعض المناهج الدعوية من العقائد والأعمال لفضيلة الشيخ العلامة أحمد بن يحيى النجمي رحمه.txt",
-   "source_catalog": "https://archive.org/details/00138_202405",
    "title_source": "catalog"
   },
   {
@@ -6469,15 +4147,6 @@
    "type": "prose",
    "bytes": 772284,
    "path": "prose/التشكلات المبكرة للفكر الإسلامي عبد الحكيم أجهر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الكواكب الدرية فى مأثر البهائية",
-   "author": "",
-   "type": "prose",
-   "bytes": 785062,
-   "path": "prose/الكواكب الدرية فى مأثر البهائية.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -6527,24 +4196,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "انتصارات يوسف بن تاشفين بطل معركة الزلاقة وقائد المرابطين موحد المغرب ومنقذ الأندلس من الصليبيين",
-   "author": "Maktbty",
-   "type": "prose",
-   "bytes": 770257,
-   "path": "prose/انتصارات يوسف بن تاشفين بطل معركة الزلاقة وقائد المرابطين موحد المغرب ومنقذ الأندلس من الصليبيين.txt",
-   "source_catalog": "https://archive.org/details/01_20201006_20201006_2329",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 769618,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (10).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أصول الدين الغزنوي ت الداعوق ط البشائر كتاب",
    "author": "",
    "type": "prose",
@@ -6586,33 +4237,6 @@
    "type": "prose",
    "bytes": 756362,
    "path": "prose/كتاب الفتح الربانى والفيض الرحمانى (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الفرق بين الفرق وبيان الفرقة الناجية منهم",
-   "author": "",
-   "type": "prose",
-   "bytes": 751728,
-   "path": "prose/الفرق بين الفرق وبيان الفرقة الناجية منهم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "حماة الاسلام",
-   "author": "",
-   "type": "prose",
-   "bytes": 749986,
-   "path": "prose/حماة الاسلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب تنبيه المغترين",
-   "author": "",
-   "type": "prose",
-   "bytes": 744912,
-   "path": "prose/كتاب تنبيه المغترين (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -6707,15 +4331,6 @@
    "title_source": "filename"
   },
   {
-   "title": "تفسير السعدي الجزء السادس نسخة 1 ( 1)",
-   "author": "Shaykh Haytham Sarhan, Shaykh Nasir Sidi",
-   "type": "prose",
-   "bytes": 730972,
-   "path": "prose/تفسير السعدي الجزء السادس نسخة 1 ( 1).txt",
-   "source_catalog": "https://archive.org/details/1-1_20250815_20250815_1738",
-   "title_source": "catalog"
-  },
-  {
    "title": "حماة الاسلام",
    "author": "",
    "type": "prose",
@@ -6768,15 +4383,6 @@
    "path": "prose/الإيمان عند السلف وعلاقته بالعمل 1-2.txt",
    "source_catalog": "https://archive.org/details/02_20200128_202001",
    "title_source": "catalog"
-  },
-  {
-   "title": "الانسان الكامل فى معرفة الاواخر والاوائل",
-   "author": "",
-   "type": "prose",
-   "bytes": 725119,
-   "path": "prose/الانسان الكامل فى معرفة الاواخر والاوائل.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "مجلة اعرف دينك العدد التاسع السنة الأولي 1445هـ",
@@ -6851,15 +4457,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الانسان الكامل فى معرفة الاواخر والاوائل",
-   "author": "",
-   "type": "prose",
-   "bytes": 709862,
-   "path": "prose/الانسان الكامل فى معرفة الاواخر والاوائل (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب شرح العلامة ابى عبد الله محمد بن يوسف ابن عم لتوفيق",
    "author": "",
    "type": "prose",
@@ -6905,15 +4502,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجزء الاول الثامن من كتاب المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 703464,
-   "path": "prose/الجزء الاول الثامن من كتاب المواقف (11).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "قصص الصحابة والصالحين",
    "author": "\"الشعراوى، محمد متولى.\"",
    "type": "prose",
@@ -6932,24 +4520,6 @@
    "title_source": "filename"
   },
   {
-   "title": "Majm rasil",
-   "author": "Ibn Taymyah, Amad ibn Abd al-alm, 1263-1328؛ Nasn, Muammad Badr al-Dn",
-   "type": "prose",
-   "bytes": 699344,
-   "path": "prose/Majm rasil.txt",
-   "source_catalog": "https://archive.org/details/majmrasil00ibnt",
-   "title_source": "catalog"
-  },
-  {
-   "title": "جنة الواقية وجنة الباقية المشهور مصباح الكفعمى",
-   "author": "\"الكفعمي، إبراهيم بن علي\"",
-   "type": "prose",
-   "bytes": 698965,
-   "path": "prose/جنة الواقية وجنة الباقية المشهور مصباح الكفعمى.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-157107",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب شرح ابى عبد الله محمد بن يوسف ابن عمر الس والتس",
    "author": "",
    "type": "prose",
@@ -6964,15 +4534,6 @@
    "type": "prose",
    "bytes": 691437,
    "path": "prose/كتاب شرح ابى عبد الله محمد بن يوسف ابن عمر الس والتس (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "جنة الواقية وجنة الباقية المشهور مصباح الكفعمى",
-   "author": "",
-   "type": "prose",
-   "bytes": 690867,
-   "path": "prose/جنة الواقية وجنة الباقية المشهور مصباح الكفعمى (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -7009,15 +4570,6 @@
    "type": "prose",
    "bytes": 681891,
    "path": "prose/لباب الأربعين في أصول الدين - سراج الدين الأرموي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الاخلاق عند الغزالى",
-   "author": "",
-   "type": "prose",
-   "bytes": 681102,
-   "path": "prose/الاخلاق عند الغزالى.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -7064,15 +4616,6 @@
    "bytes": 671123,
    "path": "prose/العقيدة في ضوء الكتاب والسنة.txt",
    "source_catalog": "https://archive.org/details/01_20230507_20230507_1230",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الاتجاهات الفكرية والسياسية في اليمن أحمد عبد الله عا P.d.f كتاب 252",
-   "author": "",
-   "type": "prose",
-   "bytes": 670455,
-   "path": "prose/الاتجاهات الفكرية والسياسية في اليمن أحمد عبد الله عا P.d.f كتاب 252.txt",
-   "source_catalog": "https://archive.org/details/0266p.d.f252",
    "title_source": "catalog"
   },
   {
@@ -7157,29 +4700,11 @@
    "title_source": "filename"
   },
   {
-   "title": "الإيمان باليوم الآخر",
-   "author": "",
-   "type": "prose",
-   "bytes": 660689,
-   "path": "prose/الإيمان باليوم الآخر.txt",
-   "source_catalog": "https://archive.org/details/0618_20221105",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب لوامع البينات فى الاسماء والصفات",
    "author": "",
    "type": "prose",
    "bytes": 660528,
    "path": "prose/كتاب لوامع البينات فى الاسماء والصفات (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "هذا الكتاب المسمى بكمال الدين واتمام النعمة فى اثب الحيرة",
-   "author": "",
-   "type": "prose",
-   "bytes": 655752,
-   "path": "prose/هذا الكتاب المسمى بكمال الدين واتمام النعمة فى اثب الحيرة.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -7229,15 +4754,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب الطبقات في خصوص الأولياء والصالحين والعلماء و لسودان",
-   "author": "",
-   "type": "prose",
-   "bytes": 644033,
-   "path": "prose/كتاب الطبقات في خصوص الأولياء والصالحين والعلماء و لسودان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "المغنى فى ابواب التوحيد والعدل",
    "author": "",
    "type": "prose",
@@ -7263,15 +4779,6 @@
    "path": "prose/الفرق بين الفرق (2).txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-155048",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الطبقات فى خصوص الاولياء والصالحين والعلماء و لسودان",
-   "author": "",
-   "type": "prose",
-   "bytes": 638929,
-   "path": "prose/كتاب الطبقات فى خصوص الاولياء والصالحين والعلماء و لسودان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الفطرية بعثة التجديد المقبلة من الحركة الإسلامية إلى دعوة الإسلام Z كتاب",
@@ -7317,15 +4824,6 @@
    "path": "prose/الإسلام في مواجهة الفلسفات القديمة - الموسوعة الإسلامية العربية 11 - أنور الجندي.txt",
    "source_catalog": "https://archive.org/details/11_20190814",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب سوسنة سليمان فى اصول العقائد والاديان",
-   "author": "",
-   "type": "prose",
-   "bytes": 631349,
-   "path": "prose/كتاب سوسنة سليمان فى اصول العقائد والاديان.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "إثبات علو الله على خلقه كتاب",
@@ -7380,15 +4878,6 @@
    "path": "prose/مفاهيم ينبغي ان تصحح - محمد قطب.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "Meya Rul Alim",
-   "author": "Muhammed Al Ghazali",
-   "type": "prose",
-   "bytes": 615869,
-   "path": "prose/Meya Rul Alim.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.361229",
-   "title_source": "catalog"
   },
   {
    "title": "الجامع لآسماء الله الحسنى كتاب",
@@ -7508,24 +4997,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجامع في الجامية 1 كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 600255,
-   "path": "prose/الجامع في الجامية 1 كتاب.txt",
-   "source_catalog": "https://archive.org/details/08251Pdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تدرج المذاهب فى التربية ونزعة سبنسر",
-   "author": "",
-   "type": "prose",
-   "bytes": 597743,
-   "path": "prose/تدرج المذاهب فى التربية ونزعة سبنسر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الإسلام والمذاهب الاقتصادية المعاصرة Z كتاب",
    "author": "",
    "type": "prose",
@@ -7553,15 +5024,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا كتاب ظهور الحقائق فى بيان الطرائق",
-   "author": "",
-   "type": "prose",
-   "bytes": 594588,
-   "path": "prose/هذا كتاب ظهور الحقائق فى بيان الطرائق.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "آثار الشيخ عبد الرحمن المعلمي 01 137181s كتاب 07",
    "author": "",
    "type": "prose",
@@ -7580,30 +5042,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "al Manār. v.35 n.1 3",
-   "author": "",
-   "type": "prose",
-   "bytes": 593506,
-   "path": "prose/al Manār. v.35 n.1 3.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "آثار الشيخ العلامة عبد الرحمن بن يحيى المعلمي",
    "author": "",
    "type": "prose",
    "bytes": 593500,
    "path": "prose/آثار الشيخ العلامة عبد الرحمن بن يحيى المعلمي.txt",
    "source_catalog": "https://archive.org/details/0203137182s_202002",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الجامع لأسماء الله الحسني كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 592645,
-   "path": "prose/الجامع لأسماء الله الحسني كتاب.txt",
-   "source_catalog": "https://archive.org/details/0830Pdf_20180405",
    "title_source": "catalog"
   },
   {
@@ -7634,29 +5078,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "al-Manār. v.35 n.1-3",
-   "author": "",
-   "type": "prose",
-   "bytes": 590185,
-   "path": "prose/al-Manār. v.35 n.1-3.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أخلاق الوزيرين مثالب الوزيرين أخلاق ال¶ صاحب ابن عباد وابن العميد - التوحيدي",
    "author": "",
    "type": "prose",
    "bytes": 586608,
    "path": "prose/أخلاق الوزيرين مثالب الوزيرين أخلاق ال¶ صاحب ابن عباد وابن العميد - التوحيدي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "حل المشكلات فى المسائل المهمات",
-   "author": "",
-   "type": "prose",
-   "bytes": 586378,
-   "path": "prose/حل المشكلات فى المسائل المهمات.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -7706,15 +5132,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الجامع في الجامية 2 كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 575834,
-   "path": "prose/الجامع في الجامية 2 كتاب.txt",
-   "source_catalog": "https://archive.org/details/08262Pdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "الاستشرلق من افتراءات المستشرقين على أصول العقائد في الإسلام كتاب",
    "author": "",
    "type": "prose",
@@ -7739,33 +5156,6 @@
    "bytes": 566366,
    "path": "prose/الصحوة الإسلامية والتحدي الحضاري Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0479ZPdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "شرح العقيدة الاصفهانية",
-   "author": "",
-   "type": "prose",
-   "bytes": 565893,
-   "path": "prose/شرح العقيدة الاصفهانية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الغارة الجديدة على الإسلام Z كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 565575,
-   "path": "prose/الغارة الجديدة على الإسلام Z كتاب.txt",
-   "source_catalog": "https://archive.org/details/0533ZPdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الدعوة إلى الله التعريف والتأصيل",
-   "author": "",
-   "type": "prose",
-   "bytes": 563970,
-   "path": "prose/الدعوة إلى الله التعريف والتأصيل.txt",
-   "source_catalog": "https://archive.org/details/01_20240325_20240325_1845",
    "title_source": "catalog"
   },
   {
@@ -7920,15 +5310,6 @@
    "path": "prose/الرد البرهاني في الإنتصار للعلامة الألباني كتاب.txt",
    "source_catalog": "https://archive.org/details/0952Pdf_20180405",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الخزائن",
-   "author": "",
-   "type": "prose",
-   "bytes": 549399,
-   "path": "prose/كتاب الخزائن.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب الإعلام في صدر الإسلام عبد اللطيف حمزة",
@@ -8093,15 +5474,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب تنبيه المغترين",
-   "author": "",
-   "type": "prose",
-   "bytes": 529106,
-   "path": "prose/كتاب تنبيه المغترين (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "سيرة الدكتور عبدالرحمن السميط Z كتاب",
    "author": "",
    "type": "prose",
@@ -8153,15 +5525,6 @@
    "bytes": 525832,
    "path": "prose/إثبات صفة العلو ابن قدامة ت الغامدي ط علوم القرآن والعلوم والحكم كتاب.txt",
    "source_catalog": "https://archive.org/details/0048Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مقدمة صفوة العرفان في تفسير القرآن كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 523920,
-   "path": "prose/مقدمة صفوة العرفان في تفسير القرآن كتاب.txt",
-   "source_catalog": "https://archive.org/details/000334_201807",
    "title_source": "catalog"
   },
   {
@@ -8345,15 +5708,6 @@
    "title_source": "filename"
   },
   {
-   "title": "أساليب الغزو الفكري للعالم الإسلامي علي جريشة كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 504420,
-   "path": "prose/أساليب الغزو الفكري للعالم الإسلامي علي جريشة كتاب.txt",
-   "source_catalog": "https://archive.org/details/0121Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "نقض عثمان بن سعيد على المريسي الجهمي العنيد فيما افترى على الله في التوحيد",
    "author": "",
    "type": "prose",
@@ -8435,15 +5789,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "اتمام الوفا في سيرة الخلفاء ط قديمة P.d.f كتاب 38",
-   "author": "",
-   "type": "prose",
-   "bytes": 494294,
-   "path": "prose/اتمام الوفا في سيرة الخلفاء ط قديمة P.d.f كتاب 38.txt",
-   "source_catalog": "https://archive.org/details/0038p.d.f38",
-   "title_source": "catalog"
-  },
-  {
    "title": "الإسلام والعلمانية كتاب",
    "author": "",
    "type": "prose",
@@ -8477,15 +5822,6 @@
    "bytes": 477224,
    "path": "prose/العلم والمعرفة في ضوء الثقافة الإسلامية دراسة تأصيلية Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0525ZPdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الإيمان والدين في القرآن عبد السلام التونجي",
-   "author": "",
-   "type": "prose",
-   "bytes": 493307,
-   "path": "prose/كتاب الإيمان والدين في القرآن عبد السلام التونجي.txt",
-   "source_catalog": "https://archive.org/details/0166Pdf",
    "title_source": "catalog"
   },
   {
@@ -8615,15 +5951,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "أساليب الغزو الفكري للعالم الإسلامي جريشة والزيبق Z كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 480744,
-   "path": "prose/أساليب الغزو الفكري للعالم الإسلامي جريشة والزيبق Z كتاب.txt",
-   "source_catalog": "https://archive.org/details/0057ZPdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "سفر السعادة 1529",
    "author": "",
    "type": "prose",
@@ -8657,15 +5984,6 @@
    "bytes": 475743,
    "path": "prose/كتاب النصائح الكافية لمن يتولى معاوية.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-086443",
-   "title_source": "catalog"
-  },
-  {
-   "title": "المجموعة المحمودية (وفيها نبذة عن النجديين من تاريخ الجبرتي) - عبد الله بن صالح بن محمود - الرياض (؟ 198)",
-   "author": "عبد الله بن صالح بن محمود",
-   "type": "prose",
-   "bytes": 473607,
-   "path": "prose/المجموعة المحمودية (وفيها نبذة عن النجديين من تاريخ الجبرتي) - عبد الله بن صالح بن محمود - الرياض (؟ 198).txt",
-   "source_catalog": "https://archive.org/details/198_20220613",
    "title_source": "catalog"
   },
   {
@@ -8703,15 +6021,6 @@
    "path": "prose/منية المريد - الشهيد الثاني.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "في آفاق التعاليم - سعيد حوى",
-   "author": "",
-   "type": "prose",
-   "bytes": 470463,
-   "path": "prose/في آفاق التعاليم - سعيد حوى.txt",
-   "source_catalog": "https://archive.org/details/012_20200203",
-   "title_source": "catalog"
   },
   {
    "title": "الاستشرلق المستشرقون الناطقون بالإنجليزية دراسة نقدية كتاب",
@@ -8792,15 +6101,6 @@
    "bytes": 462167,
    "path": "prose/الجانب الخفي وراء اسلام هؤلاء 2 كتاب.txt",
    "source_catalog": "https://archive.org/details/08352Pdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Full تكحيل العينين بشرح عقيدة الرازيَّين",
-   "author": "",
-   "type": "prose",
-   "bytes": 461926,
-   "path": "prose/Full تكحيل العينين بشرح عقيدة الرازيَّين.txt",
-   "source_catalog": "https://archive.org/details/00129full",
    "title_source": "catalog"
   },
   {
@@ -8903,24 +6203,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد",
-   "author": "\"القشاشي، أحمد بن محمد\"",
-   "type": "prose",
-   "bytes": 446328,
-   "path": "prose/كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-146004",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد",
-   "author": "\"القشاشي، أحمد بن محمد\"",
-   "type": "prose",
-   "bytes": 444881,
-   "path": "prose/كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد (2).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-146003",
-   "title_source": "catalog"
-  },
-  {
    "title": "مؤلفات محمد بن عبد الوهاب مؤلفات محمد بن عبد الوهاب في العقيدة - محمد بن عبد الوهاب",
    "author": "",
    "type": "prose",
@@ -8939,15 +6221,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد",
-   "author": "",
-   "type": "prose",
-   "bytes": 442751,
-   "path": "prose/كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "التشئيد فى مبانى كلمة التوحيد",
    "author": "فضل الرحمن القرشى.",
    "type": "prose",
@@ -8955,15 +6228,6 @@
    "path": "prose/التشئيد فى مبانى كلمة التوحيد.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-148169",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد",
-   "author": "",
-   "type": "prose",
-   "bytes": 441214,
-   "path": "prose/كتاب السمط المجيد في شأن البيعة والذكر وتلقينه وس لتوحيد (4).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الرد المخرس على زكريا بطرس كتاب",
@@ -9011,15 +6275,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "حماة الاسلام",
-   "author": "",
-   "type": "prose",
-   "bytes": 435648,
-   "path": "prose/حماة الاسلام (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الملكية في الإسلام لعيسى عبده وأحمد إسماعيل يحيى Z كتاب",
    "author": "",
    "type": "prose",
@@ -9047,24 +6302,6 @@
    "title_source": "filename"
   },
   {
-   "title": "التحفة المرضية فى الاخبار القدسية والاحاديث النبوية و السنية",
-   "author": "",
-   "type": "prose",
-   "bytes": 432203,
-   "path": "prose/التحفة المرضية فى الاخبار القدسية والاحاديث النبوية و السنية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الهداية الى الصراط المستقيم",
-   "author": "",
-   "type": "prose",
-   "bytes": 431060,
-   "path": "prose/كتاب الهداية الى الصراط المستقيم (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "السلطان عبد الحميد والخلافة الاسلامية تصحيح اكبر خطا في تاريخ الاسلام الحديث P.d.f كتاب 897",
    "author": "",
    "type": "prose",
@@ -9072,15 +6309,6 @@
    "path": "prose/السلطان عبد الحميد والخلافة الاسلامية تصحيح اكبر خطا في تاريخ الاسلام الحديث P.d.f كتاب 897.txt",
    "source_catalog": "https://archive.org/details/0972p.d.f897",
    "title_source": "catalog"
-  },
-  {
-   "title": "شرح الحاشية الزاهدية على الامور العامة من شرح المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 430697,
-   "path": "prose/شرح الحاشية الزاهدية على الامور العامة من شرح المواقف.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الاختراق اليهودي للمجتمعات الإسلامية - فرج الله عبدالباري",
@@ -9110,24 +6338,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "تهذيب الاخلاق فى التربية",
-   "author": "",
-   "type": "prose",
-   "bytes": 426566,
-   "path": "prose/تهذيب الاخلاق فى التربية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "شرح الحاشية الزاهدية على الامور العامة من شرح المواقف",
-   "author": "",
-   "type": "prose",
-   "bytes": 424652,
-   "path": "prose/شرح الحاشية الزاهدية على الامور العامة من شرح المواقف (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أصول العقيدة الإسلامية التي أقرها الإمام الطحاوي كتاب",
    "author": "",
    "type": "prose",
@@ -9144,15 +6354,6 @@
    "path": "prose/كتاب الإنسان في القرآن للعقاد.txt",
    "source_catalog": "https://archive.org/details/0162Pdf",
    "title_source": "catalog"
-  },
-  {
-   "title": "تهذيب الاخلاق فى التربية",
-   "author": "",
-   "type": "prose",
-   "bytes": 422723,
-   "path": "prose/تهذيب الاخلاق فى التربية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب اساس التقديس فى علم الكلام فى تحقيق مذهب الله ت",
@@ -9191,15 +6392,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الهداية الى الصراط المستقيم",
-   "author": "",
-   "type": "prose",
-   "bytes": 417051,
-   "path": "prose/الهداية الى الصراط المستقيم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "التبصيرفي معالم الدين كتاب",
    "author": "",
    "type": "prose",
@@ -9216,15 +6408,6 @@
    "path": "prose/أقاويل الثقات في تأويل الأسماء والصفات والآيات المحكمات والمشتبهات لمرعي المقدسي ت شعيب الأرنأؤوط كتاب.txt",
    "source_catalog": "https://archive.org/details/0228Pdf_201804",
    "title_source": "catalog"
-  },
-  {
-   "title": "Streitschrift des Gazali gegen die Batinijja sekte",
-   "author": "",
-   "type": "prose",
-   "bytes": 412207,
-   "path": "prose/Streitschrift des Gazali gegen die Batinijja sekte.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الانتلجنسيا الإسلامية الأولى كتاب",
@@ -9252,15 +6435,6 @@
    "path": "prose/النظام السياسي الإسلامي والفكر الليبرالي محمد الجوهري حمد الجوهري Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0641ZPdf",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب دفع شبه من شبه وتمرد ونسب ذلك الى السيد الجل م احمد",
-   "author": "",
-   "type": "prose",
-   "bytes": 406602,
-   "path": "prose/كتاب دفع شبه من شبه وتمرد ونسب ذلك الى السيد الجل م احمد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب عجائب القرآن السيد الجميلي",
@@ -9344,15 +6518,6 @@
    "title_source": "filename"
   },
   {
-   "title": "هذا الكتاب المستطاب، المسمى، بارشاد القلوب الى ال العقاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 388242,
-   "path": "prose/هذا الكتاب المستطاب، المسمى، بارشاد القلوب الى ال العقاب.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "al-Manār. v.35 n.7-10",
    "author": "",
    "type": "prose",
@@ -9377,15 +6542,6 @@
    "bytes": 385624,
    "path": "prose/العفاف Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0514ZPdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "أضواء جديدة على المرابطين عصمت عبد المجيد دندش",
-   "author": "",
-   "type": "prose",
-   "bytes": 383675,
-   "path": "prose/أضواء جديدة على المرابطين عصمت عبد المجيد دندش.txt",
-   "source_catalog": "https://archive.org/details/12_20230706_202307",
    "title_source": "catalog"
   },
   {
@@ -9425,24 +6581,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الانسان الكامل فى معرفة الاواخر والاوائل",
-   "author": "",
-   "type": "prose",
-   "bytes": 377941,
-   "path": "prose/الانسان الكامل فى معرفة الاواخر والاوائل (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "التحفة المرضية فى الاخبار القدسية والاحاديث النبوية و السنية",
-   "author": "",
-   "type": "prose",
-   "bytes": 377896,
-   "path": "prose/التحفة المرضية فى الاخبار القدسية والاحاديث النبوية و السنية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "AAJabreen Tsaheel Aqeedh",
    "author": "",
    "type": "prose",
@@ -9461,15 +6599,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "حاشية ابراهيم البيجورى، المسماة، بتحقيق المقام على ك الشيخ",
-   "author": "",
-   "type": "prose",
-   "bytes": 376351,
-   "path": "prose/حاشية ابراهيم البيجورى، المسماة، بتحقيق المقام على ك الشيخ.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الإقليمية جذورها وبذورها",
    "author": "",
    "type": "prose",
@@ -9485,15 +6614,6 @@
    "bytes": 375996,
    "path": "prose/MO5TASAr-TAFASEER01-02.txt",
    "source_catalog": "https://archive.org/details/16-MO5TASAr-TAFASEER01-02-2016",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الموسوعة للفرق المعاصر",
-   "author": "",
-   "type": "prose",
-   "bytes": 374081,
-   "path": "prose/الموسوعة للفرق المعاصر.txt",
-   "source_catalog": "https://archive.org/details/03_20210917_20210917_1404",
    "title_source": "catalog"
   },
   {
@@ -9596,30 +6716,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "Kitāb Tahdhīb al akhlāq wa taṭhīr al aʻrāq",
-   "author": "",
-   "type": "prose",
-   "bytes": 368808,
-   "path": "prose/Kitāb Tahdhīb al akhlāq wa taṭhīr al aʻrāq.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب أدباء أعلام بديع الزمان سعيد النورسي في مؤتمر عالمي",
    "author": "",
    "type": "prose",
    "bytes": 368212,
    "path": "prose/كتاب أدباء أعلام بديع الزمان سعيد النورسي في مؤتمر عالمي.txt",
    "source_catalog": "https://archive.org/details/0184pdf_201912",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الأنوار الإلهية شرح العقيدة السنوسية للعلامة الشيخ عبد الغني النابلسي الحنفي",
-   "author": "",
-   "type": "prose",
-   "bytes": 367991,
-   "path": "prose/الأنوار الإلهية شرح العقيدة السنوسية للعلامة الشيخ عبد الغني النابلسي الحنفي.txt",
-   "source_catalog": "https://archive.org/details/1143-nablusi-envari-ilahiyye-serhi-senusiyye",
    "title_source": "catalog"
   },
   {
@@ -9647,15 +6749,6 @@
    "bytes": 366184,
    "path": "prose/شاشة 1 الآن نفتح الصندوق ١.txt",
    "source_catalog": "https://archive.org/details/1_20231222_20231222_0533",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الإعجاز الإنسان في القرآن Z كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 365779,
-   "path": "prose/الإعجاز الإنسان في القرآن Z كتاب.txt",
-   "source_catalog": "https://archive.org/details/0256ZPdf",
    "title_source": "catalog"
   },
   {
@@ -9755,15 +6848,6 @@
    "bytes": 354995,
    "path": "prose/الاستشرلق المستشرقون وموقفهم من ثبات الشريعة كتاب.txt",
    "source_catalog": "https://archive.org/details/0407Pdf_20180403",
-   "title_source": "catalog"
-  },
-  {
-   "title": "MO5TASAr-TAFASEER29-11",
-   "author": "",
-   "type": "prose",
-   "bytes": 353645,
-   "path": "prose/MO5TASAr-TAFASEER29-11.txt",
-   "source_catalog": "https://archive.org/details/07-MO5TASAr-TAFASEER29-11-2015",
    "title_source": "catalog"
   },
   {
@@ -10010,15 +7094,6 @@
    "title_source": "filename"
   },
   {
-   "title": "حاشية العالم العلامة الحبر البحر الفهامة شيخ مشاي لى متن",
-   "author": "",
-   "type": "prose",
-   "bytes": 327684,
-   "path": "prose/حاشية العالم العلامة الحبر البحر الفهامة شيخ مشاي لى متن.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الدامغ للباطل من مذهب الحنابل للقاضي جعفر ن 1 جمال الشامي",
    "author": "",
    "type": "prose",
@@ -10073,24 +7148,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "MO5TASAr-TAFASEER20-10",
-   "author": "",
-   "type": "prose",
-   "bytes": 321906,
-   "path": "prose/MO5TASAr-TAFASEER20-10.txt",
-   "source_catalog": "https://archive.org/details/03-MO5TASAr-TAFASEER20-10-2015",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتب أئمة الدعوة النجدية - طبعات نادرة و قديمة و ملونة 2",
-   "author": "",
-   "type": "prose",
-   "bytes": 321485,
-   "path": "prose/كتب أئمة الدعوة النجدية - طبعات نادرة و قديمة و ملونة 2.txt",
-   "source_catalog": "https://archive.org/details/1-1368-1949",
-   "title_source": "catalog"
-  },
-  {
    "title": "الجامع الفريد للأسئلة والأجوبة على كتاب التوحيد لعبد الله بن جار الله كتاب",
    "author": "",
    "type": "prose",
@@ -10142,15 +7199,6 @@
    "bytes": 316895,
    "path": "prose/كتاب تدبر القرآن.txt",
    "source_catalog": "https://archive.org/details/0865Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "MO5TASAr-TAFASEER01-02",
-   "author": "",
-   "type": "prose",
-   "bytes": 316376,
-   "path": "prose/MO5TASAr-TAFASEER01-02 (2).txt",
-   "source_catalog": "https://archive.org/details/19-MO5TASAr-TAFASEER01-02-2016",
    "title_source": "catalog"
   },
   {
@@ -10226,24 +7274,6 @@
    "title_source": "filename"
   },
   {
-   "title": "Al Islam Wal Nasraniyya Maal Ilmi Wal Madniyya",
-   "author": "Al Shakh Mohammad Abduhu",
-   "type": "prose",
-   "bytes": 307259,
-   "path": "prose/Al Islam Wal Nasraniyya Maal Ilmi Wal Madniyya.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432327",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب التنوير فى اسقاط التدبير",
-   "author": "",
-   "type": "prose",
-   "bytes": 304955,
-   "path": "prose/كتاب التنوير فى اسقاط التدبير.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الرد على جميع المخالفين لأبي خزر كتاب الرد على جميع المخالفين - أبو خزر يغلا بن زلتاف الوسياني الحامي التونسي",
    "author": "",
    "type": "prose",
@@ -10260,24 +7290,6 @@
    "path": "prose/شرح الدروس المهمة لعامة الأمة.txt",
    "source_catalog": "https://archive.org/details/sharh-al-durus-al-muhimmah",
    "title_source": "catalog"
-  },
-  {
-   "title": "سؤال وجواب فى العقيدة",
-   "author": "",
-   "type": "prose",
-   "bytes": 303348,
-   "path": "prose/سؤال وجواب فى العقيدة (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "MO5TASAr-TAFASEER01-02",
-   "author": "",
-   "type": "prose",
-   "bytes": 302562,
-   "path": "prose/MO5TASAr-TAFASEER01-02 (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "حوارات في الفكر الاسلامي عبد الله كنون Z كتاب",
@@ -10415,15 +7427,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "هذا كتاب التنوير فى اسقاط التدبير",
-   "author": "",
-   "type": "prose",
-   "bytes": 291973,
-   "path": "prose/هذا كتاب التنوير فى اسقاط التدبير.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "التمهيد في دراسة العقيدة الإسلامية لمحمد سيد المسير كتاب",
    "author": "",
    "type": "prose",
@@ -10451,15 +7454,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مسائل لإيضاح المسائل - ابن عربي الشيخ الأكبر",
-   "author": "",
-   "type": "prose",
-   "bytes": 287556,
-   "path": "prose/مسائل لإيضاح المسائل - ابن عربي الشيخ الأكبر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "فقه العصر للشيخ الدادو",
    "author": "",
    "type": "prose",
@@ -10467,15 +7461,6 @@
    "path": "prose/فقه العصر للشيخ الدادو.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "hq-mr-ar PTIFF",
-   "author": "",
-   "type": "prose",
-   "bytes": 286088,
-   "path": "prose/hq-mr-ar PTIFF.txt",
-   "source_catalog": "https://archive.org/details/104349-hq-mr-ar_PTIFF",
-   "title_source": "catalog"
   },
   {
    "title": "sou2aljawab",
@@ -10541,15 +7526,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "دقائق الاخبار فى ذكر الجنة و النار",
-   "author": "\"السيوطي، عبد الرحمن بن أبي بكر\"",
-   "type": "prose",
-   "bytes": 278130,
-   "path": "prose/دقائق الاخبار فى ذكر الجنة و النار.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-160745",
-   "title_source": "catalog"
-  },
-  {
    "title": "[Ḥāshiyah ʻalá al Sullam al murawniq",
    "author": "",
    "type": "prose",
@@ -10559,30 +7535,12 @@
    "title_source": "filename"
   },
   {
-   "title": "الإسلام عقيدة وحياه النعمان عبدالمجيد القاضي كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 277537,
-   "path": "prose/الإسلام عقيدة وحياه النعمان عبدالمجيد القاضي كتاب.txt",
-   "source_catalog": "https://archive.org/details/0510Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "alsraa-alhdary-ben-alarb ar PTIFF",
    "author": "",
    "type": "prose",
    "bytes": 275944,
    "path": "prose/alsraa-alhdary-ben-alarb ar PTIFF.txt",
    "source_catalog": "https://archive.org/details/104alsraa-alhdary-ben-alarb--ar_PTIFF",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تصحيح خطأ تاريخي حول الوهابية - محمد الشويعر",
-   "author": "محمد بن سعد الشويعر",
-   "type": "prose",
-   "bytes": 275318,
-   "path": "prose/تصحيح خطأ تاريخي حول الوهابية - محمد الشويعر.txt",
-   "source_catalog": "https://archive.org/details/1419_20210307",
    "title_source": "catalog"
   },
   {
@@ -10601,15 +7559,6 @@
    "bytes": 265463,
    "path": "prose/إظهار الحقيقة وعلاج الخليقة (من مناهضة الطرقية الي مقاومة الاحتلال كتاب.txt",
    "source_catalog": "https://archive.org/details/0197Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "دقائق الاخبار فى ذكر الجنة والنار",
-   "author": "\"السيوطي، عبد الرحمن بن أبي بكر\"",
-   "type": "prose",
-   "bytes": 271847,
-   "path": "prose/دقائق الاخبار فى ذكر الجنة والنار.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-160434",
    "title_source": "catalog"
   },
   {
@@ -10773,15 +7722,6 @@
    "path": "prose/تحكيم الشريعة ودعاوى الخصوم Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0690ZPdf",
    "title_source": "catalog"
-  },
-  {
-   "title": "الناشئة",
-   "author": "",
-   "type": "prose",
-   "bytes": 262353,
-   "path": "prose/الناشئة (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "علامات يوم القيامة",
@@ -11027,15 +7967,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الديانات القديمة كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 242130,
-   "path": "prose/الديانات القديمة كتاب.txt",
-   "source_catalog": "https://archive.org/details/0941Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب التوحيد",
    "author": "",
    "type": "prose",
@@ -11117,15 +8048,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Ä°bn Teymiyye â el-Vesatiyye",
-   "author": "",
-   "type": "prose",
-   "bytes": 233746,
-   "path": "prose/Ä°bn Teymiyye â el-Vesatiyye.txt",
-   "source_catalog": "https://archive.org/details/101-bnTeymiyyeEl-vesatiyye",
-   "title_source": "catalog"
-  },
-  {
    "title": "التعليقات السنية على العقيدة الواسطية آل مبارك ت الشايع ط الصميعي كتاب",
    "author": "",
    "type": "prose",
@@ -11180,15 +8102,6 @@
    "title_source": "filename"
   },
   {
-   "title": "حقيقة دعوة الإمام الشيخ محمد بن عبد الوهاب السلفية 1401",
-   "author": "عبد الله بن سعد الرويشد",
-   "type": "prose",
-   "bytes": 227355,
-   "path": "prose/حقيقة دعوة الإمام الشيخ محمد بن عبد الوهاب السلفية 1401.txt",
-   "source_catalog": "https://archive.org/details/1401_20201217",
-   "title_source": "catalog"
-  },
-  {
    "title": "الجواب المفيد في حكم جاهل التوحيد كتاب",
    "author": "",
    "type": "prose",
@@ -11223,24 +8136,6 @@
    "path": "prose/العقيدة الاسلامية كتاب يحتوى على شهادات علماء اورب اسلامى.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "العقيدة الاسلامية كتاب يحتوى على شهادات علماء اورب اسلامى",
-   "author": "",
-   "type": "prose",
-   "bytes": 223886,
-   "path": "prose/العقيدة الاسلامية كتاب يحتوى على شهادات علماء اورب اسلامى (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Lisanul Haq",
-   "author": "Mohammad Mahdi Al Qazwini",
-   "type": "prose",
-   "bytes": 223112,
-   "path": "prose/Lisanul Haq.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432218",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب محكمة الضمير بحث اخلاقى بديباجة فى علم ال خلاقية",
@@ -11279,15 +8174,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "متن طوالع الانوار فى علم المنطق و الحكمة و التوحيد",
-   "author": "",
-   "type": "prose",
-   "bytes": 221293,
-   "path": "prose/متن طوالع الانوار فى علم المنطق و الحكمة و التوحيد.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الاستشرلق الإسلام دين سلام حوار مع مستشرق كتاب",
    "author": "",
    "type": "prose",
@@ -11315,15 +8201,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Lisanul Haq",
-   "author": "Mohammad Mahdi Al Qazwini",
-   "type": "prose",
-   "bytes": 218995,
-   "path": "prose/Lisanul Haq (2).txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.431557",
-   "title_source": "catalog"
-  },
-  {
    "title": "التبشير في بلاد الشام، لبنان سوريا فلسطين الأردن عبد الرحمن بن محمد بن عبد الرحم",
    "author": "",
    "type": "prose",
@@ -11333,30 +8210,12 @@
    "title_source": "filename"
   },
   {
-   "title": "الاستشرلق أساليب المستشرق قولد تسيهر كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 218832,
-   "path": "prose/الاستشرلق أساليب المستشرق قولد تسيهر كتاب.txt",
-   "source_catalog": "https://archive.org/details/0325Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "الخوارج أول الفرق في تاريخ الإسلام ناصر العقل كتاب",
    "author": "",
    "type": "prose",
    "bytes": 218060,
    "path": "prose/الخوارج أول الفرق في تاريخ الإسلام ناصر العقل كتاب.txt",
    "source_catalog": "https://archive.org/details/0915Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "باب ذكر المعتزلة من كتاب المنية و الامل في شرح الملل و النحل 876",
-   "author": "",
-   "type": "prose",
-   "bytes": 217971,
-   "path": "prose/باب ذكر المعتزلة من كتاب المنية و الامل في شرح الملل و النحل 876.txt",
-   "source_catalog": "https://archive.org/details/0449pdf876",
    "title_source": "catalog"
   },
   {
@@ -11378,56 +8237,11 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتب المستوى الأول",
-   "author": "",
-   "type": "prose",
-   "bytes": 214373,
-   "path": "prose/كتب المستوى الأول.txt",
-   "source_catalog": "https://archive.org/details/02_20260612",
-   "title_source": "catalog"
-  },
-  {
-   "title": "العقائد",
-   "author": "\"عنايت، عمر.\"",
-   "type": "prose",
-   "bytes": 213734,
-   "path": "prose/العقائد.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-191644",
-   "title_source": "catalog"
-  },
-  {
-   "title": "ملايين من الذين هم احياء اليوم لن يموتوا ابدا",
-   "author": "",
-   "type": "prose",
-   "bytes": 212821,
-   "path": "prose/ملايين من الذين هم احياء اليوم لن يموتوا ابدا.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الرد على النصارى المسيحية في العالم العربي ( 2)",
-   "author": "",
-   "type": "prose",
-   "bytes": 212804,
-   "path": "prose/الرد على النصارى المسيحية في العالم العربي ( 2).txt",
-   "source_catalog": "https://archive.org/details/11232Pdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "الهداية - ابن بابويه، الشيخ الصدوق",
    "author": "",
    "type": "prose",
    "bytes": 212725,
    "path": "prose/الهداية - ابن بابويه، الشيخ الصدوق.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "العقائد",
-   "author": "",
-   "type": "prose",
-   "bytes": 211924,
-   "path": "prose/العقائد (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -11464,33 +8278,6 @@
    "type": "prose",
    "bytes": 209725,
    "path": "prose/فرق الشيعة للقمي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "دقائق الاخبار وحدائق الاعتبار",
-   "author": "",
-   "type": "prose",
-   "bytes": 209583,
-   "path": "prose/دقائق الاخبار وحدائق الاعتبار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب مفتاح الفلاح ومصباح الارواح",
-   "author": "",
-   "type": "prose",
-   "bytes": 209473,
-   "path": "prose/كتاب مفتاح الفلاح ومصباح الارواح (3).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كلمات فى الاخلاق، او، مداواة النفوس",
-   "author": "",
-   "type": "prose",
-   "bytes": 209203,
-   "path": "prose/كلمات فى الاخلاق، او، مداواة النفوس.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -11783,24 +8570,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "بناء الأخلاق",
-   "author": "",
-   "type": "prose",
-   "bytes": 191053,
-   "path": "prose/بناء الأخلاق.txt",
-   "source_catalog": "https://archive.org/details/0597Pdf_201807",
-   "title_source": "catalog"
-  },
-  {
-   "title": "متن تهذيب المنطق و الكلام",
-   "author": "",
-   "type": "prose",
-   "bytes": 190850,
-   "path": "prose/متن تهذيب المنطق و الكلام.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "كتاب الفوز الاصغر",
    "author": "",
    "type": "prose",
@@ -11828,15 +8597,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "شرح مطالع الانظار على طوالع الانوار",
-   "author": "",
-   "type": "prose",
-   "bytes": 189094,
-   "path": "prose/شرح مطالع الانظار على طوالع الانوار.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شاشة 1 جماعات وعقائد عجيبة راجي عنايت",
    "author": "",
    "type": "prose",
@@ -11844,15 +8604,6 @@
    "path": "prose/شاشة 1 جماعات وعقائد عجيبة راجي عنايت.txt",
    "source_catalog": "https://archive.org/details/1_20231111_20231111_1457",
    "title_source": "catalog"
-  },
-  {
-   "title": "نشاطات مركز الابحاث العقائدي",
-   "author": "",
-   "type": "prose",
-   "bytes": 187827,
-   "path": "prose/نشاطات مركز الابحاث العقائدي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الحيدة ط الصميعي كتاب",
@@ -11981,30 +8732,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "كلام ( 11)",
-   "author": "",
-   "type": "prose",
-   "bytes": 181152,
-   "path": "prose/كلام ( 11).txt",
-   "source_catalog": "https://archive.org/details/11_20230713",
-   "title_source": "catalog"
-  },
-  {
    "title": "مجلة ( الايمان) الإسلامية. ابو بكر القادري العددان 1 و2",
    "author": "",
    "type": "prose",
    "bytes": 181121,
    "path": "prose/مجلة ( الايمان) الإسلامية. ابو بكر القادري العددان 1 و2.txt",
    "source_catalog": "https://archive.org/details/02-01-1964.-1383",
-   "title_source": "catalog"
-  },
-  {
-   "title": "شاشة 1 أيها السادة اخلعوا الأقنعة د.مصطفى محمود",
-   "author": "",
-   "type": "prose",
-   "bytes": 181010,
-   "path": "prose/شاشة 1 أيها السادة اخلعوا الأقنعة د.مصطفى محمود.txt",
-   "source_catalog": "https://archive.org/details/1-..-.",
    "title_source": "catalog"
   },
   {
@@ -12089,15 +8822,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Tuhfa Tal Areeb Fir Radde Ala Ahl Ils Saleeb",
-   "author": "Abdullah Bin Abdullah At Tarjuman",
-   "type": "prose",
-   "bytes": 178048,
-   "path": "prose/Tuhfa Tal Areeb Fir Radde Ala Ahl Ils Saleeb.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.324009",
-   "title_source": "catalog"
-  },
-  {
    "title": "باب ذكر المعتزلة من كتاب المنية والامل فى شرح كتاب الملل",
    "author": "",
    "type": "prose",
@@ -12134,24 +8858,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الدعاة من المتألهين والمتنبئين والمتمهدين",
-   "author": "",
-   "type": "prose",
-   "bytes": 175827,
-   "path": "prose/الدعاة من المتألهين والمتنبئين والمتمهدين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الدعاة من المتألهين والمتنبئين والمتمهدين",
-   "author": "",
-   "type": "prose",
-   "bytes": 175199,
-   "path": "prose/الدعاة من المتألهين والمتنبئين والمتمهدين (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شاشة 1 في ظلال رمضان هبة رءوف عزت",
    "author": "",
    "type": "prose",
@@ -12175,15 +8881,6 @@
    "type": "prose",
    "bytes": 173229,
    "path": "prose/كتاب تاريخ الجهمية والمعتزلة (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الكلم الروحانية فى الحكم اليونانية",
-   "author": "",
-   "type": "prose",
-   "bytes": 173215,
-   "path": "prose/الكلم الروحانية فى الحكم اليونانية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -12233,24 +8930,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الروضة البهية فيما بين الاشاعرة والمتريدية",
-   "author": "",
-   "type": "prose",
-   "bytes": 169831,
-   "path": "prose/الروضة البهية فيما بين الاشاعرة والمتريدية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "جاهلية وجاهليون أصنام وعاكفون( 1)[ 01 59]",
-   "author": "أيوب أبو سلمان",
-   "type": "prose",
-   "bytes": 169713,
-   "path": "prose/جاهلية وجاهليون أصنام وعاكفون( 1)[ 01 59].txt",
-   "source_catalog": "https://archive.org/details/1-01-59",
-   "title_source": "catalog"
-  },
-  {
    "title": "التوضيح المفيد لمسائل كتاب التوحيد لعبد الله بن محمد الدويش كتاب",
    "author": "",
    "type": "prose",
@@ -12296,15 +8975,6 @@
    "title_source": "filename"
   },
   {
-   "title": "مشاهد من القرآن الكريم عبيد الله بن نعيس الجهني Z كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 167617,
-   "path": "prose/مشاهد من القرآن الكريم عبيد الله بن نعيس الجهني Z كتاب.txt",
-   "source_catalog": "https://archive.org/details/1113ZPdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "العرب وإسرائيل شقاق أو وفاق",
    "author": "",
    "type": "prose",
@@ -12321,15 +8991,6 @@
    "path": "prose/كتاب الفرائد في معرفة الحي الواحد - المهدي أحمد بن يحيى.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "altreqh-alsfweh-w-rwasbha-alsh-ar PTIFF",
-   "author": "",
-   "type": "prose",
-   "bytes": 165420,
-   "path": "prose/altreqh-alsfweh-w-rwasbha-alsh-ar PTIFF.txt",
-   "source_catalog": "https://archive.org/details/133altreqh-alsfweh-w-rwasbha-alsh-ar_PTIFF",
-   "title_source": "catalog"
   },
   {
    "title": "حرية الرأي من منظور إسلامي Z كتاب",
@@ -12377,48 +9038,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "فتويان من فتاوى المنار الاصلاحية فى حقيقة الايمان و المتك",
-   "author": "",
-   "type": "prose",
-   "bytes": 163171,
-   "path": "prose/فتويان من فتاوى المنار الاصلاحية فى حقيقة الايمان و المتك.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "فتويان من فتاوى المنار الاصلاحية فى حقيقة الايمان و المتك",
-   "author": "",
-   "type": "prose",
-   "bytes": 162814,
-   "path": "prose/فتويان من فتاوى المنار الاصلاحية فى حقيقة الايمان و المتك (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "منصب الإمامة الكبرى الأحكام والضوابط",
    "author": "",
    "type": "prose",
    "bytes": 162469,
    "path": "prose/منصب الإمامة الكبرى الأحكام والضوابط.txt",
    "source_catalog": "https://archive.org/details/14524_149",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الغارة الالهية فى الانتصار للسادة الرفاعية",
-   "author": "",
-   "type": "prose",
-   "bytes": 161840,
-   "path": "prose/كتاب الغارة الالهية فى الانتصار للسادة الرفاعية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Tohfath Ul Areeb Fi Al Rad Ali Ahil Al Saleeb",
-   "author": "Ali Youmuddin",
-   "type": "prose",
-   "bytes": 161730,
-   "path": "prose/Tohfath Ul Areeb Fi Al Rad Ali Ahil Al Saleeb.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.322709",
    "title_source": "catalog"
   },
   {
@@ -12429,15 +9054,6 @@
    "path": "prose/مجلس فى نفي التشبيه.txt",
    "source_catalog": "https://archive.org/details/10012_20181128",
    "title_source": "catalog"
-  },
-  {
-   "title": "مبحث عن القوي النفسانية، أو، كتاب في النفس على نطقيين",
-   "author": "",
-   "type": "prose",
-   "bytes": 160800,
-   "path": "prose/مبحث عن القوي النفسانية، أو، كتاب في النفس على نطقيين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "أسس ومبادئ النظام المالي والاقتصادي في التشريع الإسلامي نصر فريد واصل 1179",
@@ -12485,15 +9101,6 @@
    "title_source": "filename"
   },
   {
-   "title": "كتاب الحكمة فى مخلوقات الله عز وجل",
-   "author": "",
-   "type": "prose",
-   "bytes": 159008,
-   "path": "prose/كتاب الحكمة فى مخلوقات الله عز وجل.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أصلح الأديان للإنسانية عقيدة وشريعة Z كتاب",
    "author": "",
    "type": "prose",
@@ -12501,24 +9108,6 @@
    "path": "prose/أصلح الأديان للإنسانية عقيدة وشريعة Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0070ZPdf",
    "title_source": "catalog"
-  },
-  {
-   "title": "إعتقاد أهل السنة للإسماعيلي دار الريان كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 158633,
-   "path": "prose/إعتقاد أهل السنة للإسماعيلي دار الريان كتاب.txt",
-   "source_catalog": "https://archive.org/details/0206Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الحكمة فى مخلوقات الله عز وجل",
-   "author": "",
-   "type": "prose",
-   "bytes": 158507,
-   "path": "prose/كتاب الحكمة فى مخلوقات الله عز وجل (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب 0507 المجموع القيم من كلام شيخ الإسلام وابن القيم",
@@ -12584,15 +9173,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الحكم المطلق Z كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 156813,
-   "path": "prose/الحكم المطلق Z كتاب.txt",
-   "source_catalog": "https://archive.org/details/0410ZPdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب النفس القلقة المطمئنة قصة موسى لعبدالقادر حسين",
    "author": "",
    "type": "prose",
@@ -12608,15 +9188,6 @@
    "bytes": 155958,
    "path": "prose/كتاب 0691 حرية الفكر أم حرية الكفر.txt",
    "source_catalog": "https://archive.org/details/0691Pdf_201808",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الحوثيون وبيان خطرهم على الأمة كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 155503,
-   "path": "prose/الحوثيون وبيان خطرهم على الأمة كتاب.txt",
-   "source_catalog": "https://archive.org/details/0898Pdf_20180405",
    "title_source": "catalog"
   },
   {
@@ -12672,15 +9243,6 @@
    "path": "prose/ضقثصبي34قضثصبش.txt",
    "source_catalog": "https://archive.org/details/0_20240308_20240308_0608",
    "title_source": "catalog"
-  },
-  {
-   "title": "الاسلام - ماضيه وحاضره",
-   "author": "",
-   "type": "prose",
-   "bytes": 151698,
-   "path": "prose/الاسلام - ماضيه وحاضره.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "العرب وإسرائل",
@@ -12845,15 +9407,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الرد على النصارى أضواء على المسيحية متولي يوسف شلبي",
-   "author": "",
-   "type": "prose",
-   "bytes": 144281,
-   "path": "prose/الرد على النصارى أضواء على المسيحية متولي يوسف شلبي.txt",
-   "source_catalog": "https://archive.org/details/1013Pdf_201812",
-   "title_source": "catalog"
-  },
-  {
    "title": "المعالم ( 1)",
    "author": "",
    "type": "prose",
@@ -12989,15 +9542,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "في ظلال الغدير",
-   "author": "",
-   "type": "prose",
-   "bytes": 136388,
-   "path": "prose/في ظلال الغدير.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "دستور إيران",
    "author": "",
    "type": "prose",
@@ -13034,24 +9578,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "حاشية الدسوقي على شرح الكبرى للسنوسي",
-   "author": "",
-   "type": "prose",
-   "bytes": 133246,
-   "path": "prose/حاشية الدسوقي على شرح الكبرى للسنوسي.txt",
-   "source_catalog": "https://archive.org/details/0709202308510707092023085107",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب البيان في علوم القرآن للناشئة ج 3",
-   "author": "",
-   "type": "prose",
-   "bytes": 133239,
-   "path": "prose/كتاب البيان في علوم القرآن للناشئة ج 3.txt",
-   "source_catalog": "https://archive.org/details/0214Pdf3",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب 0386 الرقى على ضوء عقيدة أهل السنة والجماعة",
    "author": "",
    "type": "prose",
@@ -13076,24 +9602,6 @@
    "bytes": 132247,
    "path": "prose/آثار الشيخ عبد الرحمن المعلمي 02 137182p كتاب 10.txt",
    "source_catalog": "https://archive.org/details/02137182p10",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب حرز الأماني ووجه التهاني في القراءات السبع",
-   "author": "",
-   "type": "prose",
-   "bytes": 131995,
-   "path": "prose/كتاب حرز الأماني ووجه التهاني في القراءات السبع.txt",
-   "source_catalog": "https://archive.org/details/0652Pdf",
-   "title_source": "catalog"
-  },
-  {
-   "title": "أسئلة الأصول القواعد النواقض الدروس نسخة 1 ( 2)",
-   "author": "",
-   "type": "prose",
-   "bytes": 131775,
-   "path": "prose/أسئلة الأصول القواعد النواقض الدروس نسخة 1 ( 2).txt",
-   "source_catalog": "https://archive.org/details/1-2_20250807_202508",
    "title_source": "catalog"
   },
   {
@@ -13133,15 +9641,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Faisal Al Tafarraqa Bainal Islam Wa Al Zidiqa",
-   "author": "Abu Hamid Mohammad Bin Mohammad Al Gizali",
-   "type": "prose",
-   "bytes": 130383,
-   "path": "prose/Faisal Al Tafarraqa Bainal Islam Wa Al Zidiqa.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.432057",
-   "title_source": "catalog"
-  },
-  {
    "title": "أصول أهل السنة كتاب",
    "author": "",
    "type": "prose",
@@ -13156,69 +9655,6 @@
    "type": "prose",
    "bytes": 129717,
    "path": "prose/كتاب القول المبين فى الرد على المبشرين الانجيليين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Faisal Al Tafarraqa Bainal Islam Wa Al Zidiqa",
-   "author": "Abu Hamid Mohammad Bin Mohammad Al Gizali",
-   "type": "prose",
-   "bytes": 129660,
-   "path": "prose/Faisal Al Tafarraqa Bainal Islam Wa Al Zidiqa (2).txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.431364",
-   "title_source": "catalog"
-  },
-  {
-   "title": "سلسلة هذا ديننا 2 عدد محرم 1446هـ د.محمد أبو رحيم",
-   "author": "",
-   "type": "prose",
-   "bytes": 129237,
-   "path": "prose/سلسلة هذا ديننا 2 عدد محرم 1446هـ د.محمد أبو رحيم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب ابن القيم إبن قيم الجوزية مسائل مختارة من ترجيحات الإمام (ابن قيم الجوزية) أ.د. جابر السميري و أ. بشير حمو",
-   "author": "",
-   "type": "prose",
-   "bytes": 128593,
-   "path": "prose/كتاب ابن القيم إبن قيم الجوزية مسائل مختارة من ترجيحات الإمام (ابن قيم الجوزية) أ.د. جابر السميري و أ. بشير حمو.txt",
-   "source_catalog": "https://archive.org/details/029...",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتب شيخ الإسلام إبن تيمية (1) - طبعات نادرة و قديمة و ملونة",
-   "author": "ابن تيمية",
-   "type": "prose",
-   "bytes": 127965,
-   "path": "prose/كتب شيخ الإسلام إبن تيمية (1) - طبعات نادرة و قديمة و ملونة.txt",
-   "source_catalog": "https://archive.org/details/1374-1954",
-   "title_source": "catalog"
-  },
-  {
-   "title": "قامعة اهل الباطل بدفع شبهات المجادل فى جواز الب لافاضل",
-   "author": "",
-   "type": "prose",
-   "bytes": 127282,
-   "path": "prose/قامعة اهل الباطل بدفع شبهات المجادل فى جواز الب لافاضل.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "القول المتين فى بيان توحيد العارفين، المسمى، نخبة ا نى الن",
-   "author": "",
-   "type": "prose",
-   "bytes": 126978,
-   "path": "prose/القول المتين فى بيان توحيد العارفين، المسمى، نخبة ا نى الن.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "نهاية الارشاد الى احتفال الميلاد",
-   "author": "",
-   "type": "prose",
-   "bytes": 126875,
-   "path": "prose/نهاية الارشاد الى احتفال الميلاد.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -13295,33 +9731,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الحل الإسلامي لمشكلة العنصرية",
-   "author": "",
-   "type": "prose",
-   "bytes": 124082,
-   "path": "prose/الحل الإسلامي لمشكلة العنصرية.txt",
-   "source_catalog": "https://archive.org/details/02_20200228",
-   "title_source": "catalog"
-  },
-  {
-   "title": "al Durrah al fākhirah",
-   "author": "",
-   "type": "prose",
-   "bytes": 123945,
-   "path": "prose/al Durrah al fākhirah.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "الجذور التاريخية لعبدة الشيطان كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 123637,
-   "path": "prose/الجذور التاريخية لعبدة الشيطان كتاب.txt",
-   "source_catalog": "https://archive.org/details/0841Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "دمعة على التوحيد في بلاد المغرب",
    "author": "دمعة على التوحيد في بلاد المغرب",
    "type": "prose",
@@ -13355,24 +9764,6 @@
    "bytes": 117097,
    "path": "prose/سؤال في المسيحية 1367198141.txt",
    "source_catalog": "https://archive.org/details/100-1367198141",
-   "title_source": "catalog"
-  },
-  {
-   "title": "المرأة بين الأصول و التقاليد لحسن الترابي 0",
-   "author": "",
-   "type": "prose",
-   "bytes": 119070,
-   "path": "prose/المرأة بين الأصول و التقاليد لحسن الترابي 0.txt",
-   "source_catalog": "https://archive.org/details/0_20240121_20240121_0245",
-   "title_source": "catalog"
-  },
-  {
-   "title": "Dalilu L Aarifeen",
-   "author": "Chishti M",
-   "type": "prose",
-   "bytes": 119061,
-   "path": "prose/Dalilu L Aarifeen.txt",
-   "source_catalog": "https://archive.org/details/dli.ernet.286473",
    "title_source": "catalog"
   },
   {
@@ -13565,15 +9956,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الرد القاطع بلسان أهل الصنائع ( 1)",
-   "author": "محمد الصوالحي",
-   "type": "prose",
-   "bytes": 108331,
-   "path": "prose/الرد القاطع بلسان أهل الصنائع ( 1).txt",
-   "source_catalog": "https://archive.org/details/1_20230228_20230228_1929",
-   "title_source": "catalog"
-  },
-  {
    "title": "في ستة أيام -علي العمري",
    "author": "د علي العمري",
    "type": "prose",
@@ -13581,15 +9963,6 @@
    "path": "prose/في ستة أيام -علي العمري.txt",
    "source_catalog": "https://archive.org/details/11_20250527_20250527_1829",
    "title_source": "catalog"
-  },
-  {
-   "title": "هذا كتاب منهاج النجاة",
-   "author": "",
-   "type": "prose",
-   "bytes": 106674,
-   "path": "prose/هذا كتاب منهاج النجاة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "عبر وعظات من حياة الصحابة خالد بن الوليد Z كتاب",
@@ -13608,15 +9981,6 @@
    "path": "prose/الإيمان الحق لعلي جرشة كتاب.txt",
    "source_catalog": "https://archive.org/details/0636Pdf_20180403",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب الدرة الفاخرة فى كشف علوم الاخرة",
-   "author": "",
-   "type": "prose",
-   "bytes": 105216,
-   "path": "prose/كتاب الدرة الفاخرة فى كشف علوم الاخرة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الفتنة الطائفية الجذور الواقع المستقبل راغب السرجاني Z كتاب",
@@ -13718,15 +10082,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "النافع يوم الحشر فى شرح باب الحادى عشر",
-   "author": "\"سيورى، المقداد بن عبد الله.\"",
-   "type": "prose",
-   "bytes": 101343,
-   "path": "prose/النافع يوم الحشر فى شرح باب الحادى عشر.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-086945",
-   "title_source": "catalog"
-  },
-  {
    "title": "التيار العقلي لدى المعتزلة وأثره في حياة المسلمين المعاصرة كتاب",
    "author": "",
    "type": "prose",
@@ -13743,15 +10098,6 @@
    "path": "prose/الإفتراء على الشيخ محمد بن عبد الوهاب بإدعاء النبوة، وانتقاص الرسول ( ﷺ ).txt",
    "source_catalog": "https://archive.org/details/1_20210716_20210716_1958",
    "title_source": "catalog"
-  },
-  {
-   "title": "Tafseer Suratul Asr",
-   "author": "",
-   "type": "prose",
-   "bytes": 100067,
-   "path": "prose/Tafseer Suratul Asr.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الخطوط العريضة للأسس التي قام عليها دين الشيعة الإمامية الإثنى عشرية الخطيب كتاب",
@@ -13880,15 +10226,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الشيخ عبد الحميد بن باديس نوابغ العرب رقم 14 دار العودة 1976م",
-   "author": "",
-   "type": "prose",
-   "bytes": 93751,
-   "path": "prose/الشيخ عبد الحميد بن باديس نوابغ العرب رقم 14 دار العودة 1976م.txt",
-   "source_catalog": "https://archive.org/details/14-1976_20231214",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب 1136 معبودات جديدة",
    "author": "",
    "type": "prose",
@@ -13950,15 +10287,6 @@
    "path": "prose/كتاب علم التوحيد.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "أبحاث أصولية تتعلق بالتوحيد كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 91285,
-   "path": "prose/أبحاث أصولية تتعلق بالتوحيد كتاب.txt",
-   "source_catalog": "https://archive.org/details/0008Pdf_201804",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب علم التوحيد",
@@ -14195,15 +10523,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "Al Amsal Al Hikiya Min Kalam Baz Mashaheer Al Falasafa Al Awwaleem",
-   "author": "Not Available",
-   "type": "prose",
-   "bytes": 81149,
-   "path": "prose/Al Amsal Al Hikiya Min Kalam Baz Mashaheer Al Falasafa Al Awwaleem.txt",
-   "source_catalog": "https://archive.org/details/in.ernet.dli.2015.362185",
-   "title_source": "catalog"
-  },
-  {
    "title": "عقيدة السلف أصحاب الحديث 1763",
    "author": "",
    "type": "prose",
@@ -14222,24 +10541,6 @@
    "title_source": "filename"
   },
   {
-   "title": "نظم الدرر فى سلك شق القمر",
-   "author": "",
-   "type": "prose",
-   "bytes": 79770,
-   "path": "prose/نظم الدرر فى سلك شق القمر.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "Umm Al-Qura 1924 - 1926: Iss 38",
-   "author": "",
-   "type": "prose",
-   "bytes": 79741,
-   "path": "prose/Umm Al-Qura 1924 - 1926 Iss 38.txt",
-   "source_catalog": "https://archive.org/details/sim_umm-al-qura_1924-1926_38",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب الصفات للإمام الدارقطني",
    "author": "",
    "type": "prose",
@@ -14247,15 +10548,6 @@
    "path": "prose/كتاب الصفات للإمام الدارقطني.txt",
    "source_catalog": "https://archive.org/details/0997Pdf_201807",
    "title_source": "catalog"
-  },
-  {
-   "title": "Umm Al Qura 1924 1926 Iss 38 - simummalqura",
-   "author": "",
-   "type": "prose",
-   "bytes": 79139,
-   "path": "prose/Umm Al Qura 1924 1926 Iss 38 - simummalqura.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الضوابط 1",
@@ -14283,15 +10575,6 @@
    "path": "prose/rsael-fy-altwhed-almlhh-f-abn-ar PTIFF.txt",
    "source_catalog": "https://archive.org/details/183rsael-fy-altwhed-almlhh-f-abn-ar_PTIFF",
    "title_source": "catalog"
-  },
-  {
-   "title": "هذه حاشية العلامة الشيخ محمد بن على الصبان عل شرح ال",
-   "author": "",
-   "type": "prose",
-   "bytes": 78312,
-   "path": "prose/هذه حاشية العلامة الشيخ محمد بن على الصبان عل شرح ال.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "Muhammed Muhyiddin el-Esfer â Hikmetu ve Esbabu Tahrimi Lahmiâl-HÄ±nzir fiâl-Ä°lm veâd-Din",
@@ -14381,15 +10664,6 @@
    "bytes": 76377,
    "path": "prose/الأحتجاج ج 1 العلامة ابي منصور احمد بن علي بن أبي طالب الطبرسي.txt",
    "source_catalog": "https://archive.org/details/1_20210908_202109",
-   "title_source": "catalog"
-  },
-  {
-   "title": "التوحيد وبيان العقيدة السلفية النقية",
-   "author": "عبد الله بن محمد بن حميد",
-   "type": "prose",
-   "bytes": 76290,
-   "path": "prose/التوحيد وبيان العقيدة السلفية النقية.txt",
-   "source_catalog": "https://archive.org/details/tawhid-salafi-creed-2009-1774540961",
    "title_source": "catalog"
   },
   {
@@ -14525,15 +10799,6 @@
    "bytes": 72613,
    "path": "prose/الوصايا العشر في آخر سورة الأنعام.txt",
    "source_catalog": "https://archive.org/details/0569Pdf_201807",
-   "title_source": "catalog"
-  },
-  {
-   "title": "جريدة الأستاذ 34",
-   "author": "عبد الله النديم",
-   "type": "prose",
-   "bytes": 71969,
-   "path": "prose/جريدة الأستاذ 34.txt",
-   "source_catalog": "https://archive.org/details/AlostathNewspaper_34",
    "title_source": "catalog"
   },
   {
@@ -14771,15 +11036,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "كتاب الفقه الاكبر فى التوحيد",
-   "author": "",
-   "type": "prose",
-   "bytes": 64085,
-   "path": "prose/كتاب الفقه الاكبر فى التوحيد (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الاستشرلق الاستشراق ومنهج نقده كتاب",
    "author": "",
    "type": "prose",
@@ -14787,15 +11043,6 @@
    "path": "prose/الاستشرلق الاستشراق ومنهج نقده كتاب.txt",
    "source_catalog": "https://archive.org/details/0358Pdf_20180403",
    "title_source": "catalog"
-  },
-  {
-   "title": "تاريخ الفنون الجميلة فى القرون الوسطى",
-   "author": "",
-   "type": "prose",
-   "bytes": 64053,
-   "path": "prose/تاريخ الفنون الجميلة فى القرون الوسطى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الأستاذ الدكتور عبدالرحمن عبدالواحد الشجاع الرسولية لتعز",
@@ -14832,15 +11079,6 @@
    "path": "prose/الاستشرلق موقف الاستشراق من السنة والسيرة النبوية كتاب.txt",
    "source_catalog": "https://archive.org/details/0479Pdf_20180403",
    "title_source": "catalog"
-  },
-  {
-   "title": "شرح الالهامى من الفيض الالهامى",
-   "author": "",
-   "type": "prose",
-   "bytes": 62053,
-   "path": "prose/شرح الالهامى من الفيض الالهامى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الإفصاح عن منهجية الإسلام في المزاح",
@@ -14951,15 +11189,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "العلاج النفسي بالقرآن 0",
-   "author": "",
-   "type": "prose",
-   "bytes": 58570,
-   "path": "prose/العلاج النفسي بالقرآن 0.txt",
-   "source_catalog": "https://archive.org/details/0_20200319_202003",
-   "title_source": "catalog"
-  },
-  {
    "title": "الإعلام بنقد كتاب نشأة الفكر الفلسفي الإسلامي Z كتاب",
    "author": "",
    "type": "prose",
@@ -15003,24 +11232,6 @@
    "path": "prose/اتباع الرسول بصحيح المنقول وصريح المعقول ، ابن تيمية كتاب.txt",
    "source_catalog": "https://archive.org/details/0035Pdf_201804",
    "title_source": "catalog"
-  },
-  {
-   "title": "الاستشرلق رؤية المستشرق جولدتسيهر للفرق الإسلامية في كتابها العقيدة والشريعة في الإسلام كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 57508,
-   "path": "prose/الاستشرلق رؤية المستشرق جولدتسيهر للفرق الإسلامية في كتابها العقيدة والشريعة في الإسلام كتاب.txt",
-   "source_catalog": "https://archive.org/details/0442Pdf_20180403",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كتاب خلاصة التصانيف فى التصوف",
-   "author": "",
-   "type": "prose",
-   "bytes": 57379,
-   "path": "prose/كتاب خلاصة التصانيف فى التصوف.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "Lomat Eeteqad",
@@ -15428,24 +11639,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "شـرح العقيدة الحفيدة",
-   "author": "الشيخ الإمام أبي حامد محمد العربي الفاسي",
-   "type": "prose",
-   "bytes": 42213,
-   "path": "prose/شـرح العقيدة الحفيدة.txt",
-   "source_catalog": "https://archive.org/details/1_20250930_20250930_1307",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الأربعين في دلائل التوحيد كتاب",
-   "author": "",
-   "type": "prose",
-   "bytes": 41947,
-   "path": "prose/الأربعين في دلائل التوحيد كتاب.txt",
-   "source_catalog": "https://archive.org/details/0300Pdf_201804",
-   "title_source": "catalog"
-  },
-  {
    "title": "عيد الحب",
    "author": "",
    "type": "prose",
@@ -15527,15 +11720,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الوصيّة بالتوحيد والسنّة 01",
-   "author": "",
-   "type": "prose",
-   "bytes": 38385,
-   "path": "prose/الوصيّة بالتوحيد والسنّة 01.txt",
-   "source_catalog": "https://archive.org/details/01_20191116_20191116",
-   "title_source": "catalog"
-  },
-  {
    "title": "المجلس الأول من تجريد التوحيد للعلامة المقريزي بشرح فضيلة الشيخ مشهور تفريغ 1",
    "author": "",
    "type": "prose",
@@ -15597,15 +11781,6 @@
    "path": "prose/كتاب العقيدة الصحيحة وما يضادها.txt",
    "source_catalog": "https://archive.org/details/179_20200726",
    "title_source": "catalog"
-  },
-  {
-   "title": "كتاب بغية القاصدين لفضائل احياء علوم الدين",
-   "author": "",
-   "type": "prose",
-   "bytes": 36771,
-   "path": "prose/كتاب بغية القاصدين لفضائل احياء علوم الدين.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "العالم الرباني سماحة الشيخ محمد بن إبراهيم",
@@ -15741,15 +11916,6 @@
    "path": "prose/كتاب 0390 الروضة الغنَّاء فيما يجب معرفته على الأبناء.txt",
    "source_catalog": "https://archive.org/details/0390Pdf_201808",
    "title_source": "catalog"
-  },
-  {
-   "title": "الفرق بين القضاة العادلة والجائرة والشهود الصادقة والكاذبة لأبي سعيد النقاش مخطوط الفرق بي - أبو سعيد محمد بن",
-   "author": "",
-   "type": "prose",
-   "bytes": 33725,
-   "path": "prose/الفرق بين القضاة العادلة والجائرة والشهود الصادقة والكاذبة لأبي سعيد النقاش مخطوط الفرق بي - أبو سعيد محمد بن.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "لمعة الاعتقاد الهادي إلى سبيل الرشاد",
@@ -16094,15 +12260,6 @@
    "title_source": "filename"
   },
   {
-   "title": "إحياء السنة وإخماد البدعة - عثمان بن فودى",
-   "author": "عثمان بن فودى",
-   "type": "prose",
-   "bytes": 23248,
-   "path": "prose/إحياء السنة وإخماد البدعة - عثمان بن فودى.txt",
-   "source_catalog": "https://archive.org/details/1_20210325_202103",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب 0855 شهر الجود",
    "author": "",
    "type": "prose",
@@ -16445,29 +12602,11 @@
    "title_source": "filename"
   },
   {
-   "title": "بيان ضعف حديث من كان عنده نصيحة لذي سلطان فلا يبدها له علانية",
-   "author": "",
-   "type": "prose",
-   "bytes": 13401,
-   "path": "prose/بيان ضعف حديث من كان عنده نصيحة لذي سلطان فلا يبدها له علانية.txt",
-   "source_catalog": "https://archive.org/details/1_20210213_20210213_1735",
-   "title_source": "catalog"
-  },
-  {
    "title": "كتاب الديانة - الهادي الى الحقق يحيى",
    "author": "",
    "type": "prose",
    "bytes": 13337,
    "path": "prose/كتاب الديانة - الهادي الى الحقق يحيى.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "عثمان بكار إشكالية الدين والعلمانية، الإسلام نموذجا، أية علاقة؟",
-   "author": "",
-   "type": "prose",
-   "bytes": 13309,
-   "path": "prose/عثمان بكار إشكالية الدين والعلمانية، الإسلام نموذجا، أية علاقة؟.txt",
    "source_catalog": "",
    "title_source": "filename"
   },
@@ -16508,15 +12647,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "تاريخ ابن غنام (طبعة مختلفة) في أجزاء",
-   "author": "الحسين بن غنام",
-   "type": "prose",
-   "bytes": 12447,
-   "path": "prose/تاريخ ابن غنام (طبعة مختلفة) في أجزاء.txt",
-   "source_catalog": "https://archive.org/details/1.0_20200122",
-   "title_source": "catalog"
-  },
-  {
    "title": "الحكم على السلفيين الذين يخالفونه في مواقفه وينتقدون أخطاءه. 3",
    "author": "",
    "type": "prose",
@@ -16553,15 +12683,6 @@
    "title_source": "filename"
   },
   {
-   "title": "فاعلم الولاء والبراء",
-   "author": "",
-   "type": "prose",
-   "bytes": 11167,
-   "path": "prose/فاعلم الولاء والبراء.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أدلة الوحدانية في الرد على النصرانية",
    "author": "",
    "type": "prose",
@@ -16589,24 +12710,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "التحذير من الانضمام إلى الجماعات الحزبية",
-   "author": "",
-   "type": "prose",
-   "bytes": 10420,
-   "path": "prose/التحذير من الانضمام إلى الجماعات الحزبية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "كتاب الفرق بين المقدمة والتمهيد",
-   "author": "",
-   "type": "prose",
-   "bytes": 10247,
-   "path": "prose/كتاب الفرق بين المقدمة والتمهيد.txt",
-   "source_catalog": "https://archive.org/details/00053pdf",
-   "title_source": "catalog"
-  },
-  {
    "title": "أصول العدل والتوحيد - القاسم الرسي",
    "author": "",
    "type": "prose",
@@ -16622,15 +12725,6 @@
    "bytes": 8156,
    "path": "prose/الحصة 18.txt",
    "source_catalog": "https://archive.org/details/18_20211017",
-   "title_source": "catalog"
-  },
-  {
-   "title": "النواقض نسخة 1 ( 1)",
-   "author": "Shaykh Haytham Sarhaan",
-   "type": "prose",
-   "bytes": 8148,
-   "path": "prose/النواقض نسخة 1 ( 1).txt",
-   "source_catalog": "https://archive.org/details/1-1_20250807_20250807",
    "title_source": "catalog"
   },
   {
@@ -16658,15 +12752,6 @@
    "bytes": 7079,
    "path": "prose/تزكية بعض المبتدعة ومخالطتهم وزيارتهم والعمل معهم. 3.txt",
    "source_catalog": "https://archive.org/details/19.pdf3",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مراتب الدين الاسلامي ( 1)",
-   "author": "Shaykh Haytham Sarhaan",
-   "type": "prose",
-   "bytes": 6997,
-   "path": "prose/مراتب الدين الاسلامي ( 1).txt",
-   "source_catalog": "https://archive.org/details/1_20250810_20250810_2232",
    "title_source": "catalog"
   },
   {
